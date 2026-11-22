@@ -1235,6 +1235,213 @@
         }
       ],
       "notes": "2026-11-15. DISPUTED O JOGO analyst split (2-1), not confirmed at S360 multi-source threshold; excluded from public totals."
+    },
+    {
+      "decision_id": "2026-08-08-estrela-sporting-26m-doue-missed-yellow",
+      "match_id": "2026-08-08-estrela-sporting",
+      "tracked_club": "Sporting CP",
+      "minute": "26",
+      "incident": "Eddy Doué (Estrela) struck Geny Catamo with extended arm and was not cautioned",
+      "direction": "against",
+      "status": "confirmed",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/pedro-henriques-detalha-todos-os-lances-polemicos-do-estrela-da-amadora-sporting-2026080823504211539",
+          "verdict": "error_missing_yellow"
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "reviewer": "José Leirós",
+          "url": "https://rr.pt/bola-branca/noticia/amp/futebol-nacional/2026/08/08/nota-3-para-joao-goncalves-no-estrela-sporting-vermelho-por-mostrar-a-doue/481214/",
+          "verdict": "error_missing_yellow"
+        }
+      ],
+      "notes": "Independent direct retrospective expert agreement that Doué should have seen yellow. Only refereeing errors, not actual on-field shown yellows. Published referee totals remain withheld until full match coverage."
+    },
+    {
+      "decision_id": "2026-08-08-estrela-sporting-52m-doue-yellow-vs-red",
+      "match_id": "2026-08-08-estrela-sporting",
+      "tracked_club": "Sporting CP",
+      "minute": "52",
+      "incident": "Eddy Doué shown yellow for late studs-on-foot tackle on Georgios Vagiannidis; severity contested",
+      "direction": "against",
+      "status": "disputed",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/pedro-henriques-detalha-todos-os-lances-polemicos-do-estrela-da-amadora-sporting-2026080823504211539",
+          "verdict": "yellow_correct"
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "reviewer": "José Leirós",
+          "url": "https://rr.pt/bola-branca/noticia/amp/futebol-nacional/2026/08/08/nota-3-para-joao-goncalves-no-estrela-sporting-vermelho-por-mostrar-a-doue/481214/",
+          "verdict": "direct_red_required"
+        }
+      ],
+      "notes": "Direct cross-editorial conflict; no referee-error confirmation. Actual displayed Doué yellow is unchanged in discipline source of truth."
+    },
+    {
+      "decision_id": "2026-08-08-estrela-sporting-67m-doue-second-yellow",
+      "match_id": "2026-08-08-estrela-sporting",
+      "tracked_club": "Sporting CP",
+      "minute": "67",
+      "incident": "Eddy Doué grabbed Suárez's neck/head after earlier caution; possible missed second yellow and dismissal",
+      "direction": "against",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/pedro-henriques-detalha-todos-os-lances-polemicos-do-estrela-da-amadora-sporting-2026080823504211539",
+          "verdict": "missed_second_yellow"
+        }
+      ],
+      "notes": "Single expert editorial family supports missed second yellow; hypothetical second caution and dismissal excluded from both actual card counts and public referee totals."
+    },
+    {
+      "decision_id": "2026-08-08-estrela-sporting-71m-estrela-goal-quaresma",
+      "match_id": "2026-08-08-estrela-sporting",
+      "tracked_club": "Sporting CP",
+      "minute": "71",
+      "incident": "Estrela goal validated despite alleged Antonetti pull on Eduardo Quaresma",
+      "direction": "against",
+      "status": "disputed",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/pedro-henriques-detalha-todos-os-lances-polemicos-do-estrela-da-amadora-sporting-2026080823504211539",
+          "verdict": "goal_should_be_disallowed"
+        },
+        {
+          "source_family": "O JOGO / Jorge Coroado",
+          "reviewer": "Jorge Coroado",
+          "url": "https://verdadedesportiva.pt/jogos/b68c6dac-da50-48e5-9e8f-cfb4d16e9407",
+          "verdict": "goal_should_be_disallowed",
+          "note": "Verbatim attributed from O JOGO by Verdade Desportiva"
+        },
+        {
+          "source_family": "O JOGO / Fortunato Azevedo",
+          "reviewer": "Fortunato Azevedo",
+          "url": "https://verdadedesportiva.pt/jogos/b68c6dac-da50-48e5-9e8f-cfb4d16e9407",
+          "verdict": "goal_correct",
+          "note": "Verbatim attributed from O JOGO by Verdade Desportiva"
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "reviewer": "José Leirós",
+          "url": "https://rr.pt/bola-branca/noticia/amp/futebol-nacional/2026/08/08/nota-3-para-joao-goncalves-no-estrela-sporting-vermelho-por-mostrar-a-doue/481214/",
+          "verdict": "goal_correct"
+        }
+      ],
+      "notes": "Independent A BOLA/O JOGO vs Renascença/O JOGO split. Disputed, excluded."
+    },
+    {
+      "decision_id": "2026-08-09-fc-porto-alverca-5m-var-penalty",
+      "match_id": "2026-08-09-fc-porto-alverca",
+      "tracked_club": "FC Porto",
+      "minute": "5",
+      "incident": "VAR-assisted awarded FC Porto penalty after Matheus Mendes contacted André Silva; legitimacy disputed",
+      "direction": "for",
+      "status": "disputed",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-aos-lances-mais-importantes-do-fc-porto-alverca-2026080923190157589",
+          "verdict": "penalty_correct"
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "reviewer": "Tiago Antunes",
+          "url": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/08/09/nota-2-para-luis-godinho-no-fc-porto-alverca-penalti-mal-assinalado/481276/",
+          "verdict": "penalty_incorrect_VAR_error"
+        },
+        {
+          "source_family": "Record / Marco Ferreira and Jorge Faustino (secondary quote)",
+          "reviewer": "Marco Ferreira; Jorge Faustino",
+          "url": "https://foradejogo.pt/penaltis-porto-bem-assinalados-especialistas/111619/",
+          "verdict": "penalty_correct",
+          "note": "Record assessment quoted by independent outlet, original Record direct article not retrieved"
+        }
+      ],
+      "notes": "2026-11-22 newly documented material conflict. Do not treat aggregate VD no-error label as universal consensus while Renascença explicit contrary verdict exists; exclude from confirmed/public totals."
+    },
+    {
+      "decision_id": "2026-08-09-fc-porto-alverca-21m-line-out-incorrect",
+      "match_id": "2026-08-09-fc-porto-alverca",
+      "tracked_club": "FC Porto",
+      "minute": "21",
+      "incident": "Assistant stopped promising Porto move despite William Gomes playing ball while still in bounds",
+      "direction": "against",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-aos-lances-mais-importantes-do-fc-porto-alverca-2026080923190157589",
+          "verdict": "incorrect_out_call"
+        }
+      ],
+      "notes": "Single editorial family; only candidate and below S360 independent confirmation threshold."
+    },
+    {
+      "decision_id": "2026-08-09-fc-porto-alverca-70m-phantom-foul",
+      "match_id": "2026-08-09-fc-porto-alverca",
+      "tracked_club": "FC Porto",
+      "minute": "70",
+      "incident": "Direct free kick awarded to Porto after Pablo Rosario fell without contact according to Marco Ferreira",
+      "direction": "for",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Record / Marco Ferreira (secondary quote)",
+          "reviewer": "Marco Ferreira",
+          "url": "https://foradejogo.pt/penaltis-porto-bem-assinalados-especialistas/111619/",
+          "verdict": "incorrect_free_kick"
+        }
+      ],
+      "notes": "Primary Record text not fetched; secondary quote only, candidate and excluded."
+    },
+    {
+      "decision_id": "2026-11-08-estrela-benfica-6m-scholze-missed-yellow",
+      "match_id": "2026-11-08-estrela-benfica",
+      "tracked_club": "SL Benfica",
+      "minute": "6",
+      "incident": "Max Scholze apparently held Prestianni's jersey on a promising run, free kick/yellow not awarded",
+      "direction": "against",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/benfica-sofreu-golo-ilegal-a-analise-de-pedro-henriques-ao-jogo-com-o-e-amadora-2026110900435868315",
+          "verdict": "missing_foul_and_yellow"
+        }
+      ],
+      "notes": "One named source on 2026-11-09, cross-source confirmation missing; J11 game remains pending full referee threshold."
+    },
+    {
+      "decision_id": "2026-11-08-estrela-benfica-90+2m-lukebakio-missed-yellow",
+      "match_id": "2026-11-08-estrela-benfica",
+      "tracked_club": "SL Benfica",
+      "minute": "90+2",
+      "incident": "Dodi Lukebakio contact to Encada's face/head, alleged caution not shown",
+      "direction": "for",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/benfica-sofreu-golo-ilegal-a-analise-de-pedro-henriques-ao-jogo-com-o-e-amadora-2026110900435868315",
+          "verdict": "missing_yellow"
+        }
+      ],
+      "notes": "One editorial source; not a confirmed error. Shown-card discipline totals unchanged."
     }
   ]
 }
