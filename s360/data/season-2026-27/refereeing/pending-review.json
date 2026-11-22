@@ -3,13 +3,6 @@
   "purpose": "Every unreviewed tracked played game must remain explicitly pending. All games already reviewed with sufficient threshold listed separately. No implicit zero errors.",
   "matches": [
     {
-      "match_id": "2026-08-09-fc-porto-alverca",
-      "comparison_game_number": 1,
-      "tracked_club": "FC Porto",
-      "opponent": "FC Alverca",
-      "review_status": "pending_backfill"
-    },
-    {
       "match_id": "2026-08-15-rio-ave-fc-porto",
       "comparison_game_number": 2,
       "tracked_club": "FC Porto",
@@ -40,13 +33,6 @@
       "review_status": "pending_backfill"
     },
     {
-      "match_id": "2026-08-09-benfica-academico",
-      "comparison_game_number": 1,
-      "tracked_club": "SL Benfica",
-      "opponent": "Académico de Viseu FC",
-      "review_status": "pending_backfill"
-    },
-    {
       "match_id": "2026-08-17-casa-pia-benfica",
       "comparison_game_number": 2,
       "tracked_club": "SL Benfica",
@@ -65,13 +51,6 @@
       "comparison_game_number": 4,
       "tracked_club": "SL Benfica",
       "opponent": "CS Marítimo",
-      "review_status": "pending_backfill"
-    },
-    {
-      "match_id": "2026-08-08-estrela-sporting",
-      "comparison_game_number": 1,
-      "tracked_club": "Sporting CP",
-      "opponent": "CF Estrela da Amadora",
       "review_status": "pending_backfill"
     },
     {
@@ -371,10 +350,15 @@
           "source_family": "O JOGO / Verdade Desportiva",
           "url": "https://verdadedesportiva.pt/lances/2d28ce21-6598-40b5-92eb-3b1d4bb49a94",
           "finding": "35' Pavlidis face-contact alleged missed caution; Coroado/Fortunato would caution, Leirós would not. One editorial family, incident DISPUTED and NOT confirmed."
+        },
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "url": "https://www.abola.pt/noticias/benfica-sofreu-golo-ilegal-a-analise-de-pedro-henriques-ao-jogo-com-o-e-amadora-2026110900435868315",
+          "finding": "6m missed foul/Scholze yellow and 90+2m Lukebakio missed yellow claimed by one expert family; candidate only; other decisive goals/penalty reviewed."
         }
       ],
-      "notes": "Recent final; no referee-error conclusion, all review families pending independent evidence.\n2026-11-08: A BOLA Pedro Henriques / Renascença José Leirós processed for Sporting; Porto videos located but untranscribed; Benfica post-match independent expert reviews still pending. No assumption of zero errors.\n2026-11-08 late: factual events independently reconciled; searched fresh Pedro Henriques/A BOLA, Record panel Marco Ferreira/Jorge Faustino/Iturralde, O JOGO panel Coroado/Leirós/Fortunato, Renascença VAR Bola Branca, Verdade Desportiva, FPF VAR and VSPORTS. No retrospective auditable named-per-incident verdict yet: leave entire refereeing perspective PENDING and exclude all unconfirmed decisions. Discipline J11 is a separate publishable milestone.\n2026-11-15: 35m Pavlidis yellow O JOGO expert split 2–1; logged as DISPUTED, no public totals.",
-      "last_checked_at": "2026-11-15"
+      "notes": "Recent final; no referee-error conclusion, all review families pending independent evidence.\n2026-11-08: A BOLA Pedro Henriques / Renascença José Leirós processed for Sporting; Porto videos located but untranscribed; Benfica post-match independent expert reviews still pending. No assumption of zero errors.\n2026-11-08 late: factual events independently reconciled; searched fresh Pedro Henriques/A BOLA, Record panel Marco Ferreira/Jorge Faustino/Iturralde, O JOGO panel Coroado/Leirós/Fortunato, Renascença VAR Bola Branca, Verdade Desportiva, FPF VAR and VSPORTS. No retrospective auditable named-per-incident verdict yet: leave entire refereeing perspective PENDING and exclude all unconfirmed decisions. Discipline J11 is a separate publishable milestone.\n2026-11-15: 35m Pavlidis yellow O JOGO expert split 2–1; logged as DISPUTED, no public totals.\n2026-11-22: Added full retrospective named A BOLA review; 2 isolated candidate disciplinary incidents require another independent analyst. Still pending.",
+      "last_checked_at": "2026-11-22"
     }
   ],
   "already_complete_elsewhere": [
@@ -383,9 +367,12 @@
     "2026-09-13-benfica-gil-vicente",
     "2026-09-13-famalicao-sporting",
     "2026-09-19-sporting-arouca",
-    "2026-10-25-sporting-academico"
+    "2026-10-25-sporting-academico",
+    "2026-08-08-estrela-sporting",
+    "2026-08-09-fc-porto-alverca",
+    "2026-08-09-benfica-academico"
   ],
   "source_for_fixture_backfill": "Primeira Liga 2026/27 results pages cross-checked against club fixture pages where available.",
-  "last_checked_at": "2026-11-15",
-  "last_check_note": "J11 is latest fully played equal-sample league round; J12 not commenced by 15 Nov. 6 completed of 33 tracked referee perspectives, 27 still pending: no public referee totals, no inference of zero. DTN-reported positions contradict named analysts for Gil Vicente–Porto Elimbi red (prior confirmed downgraded to disputed) and Vitória–Porto Froholdt penalty (candidate promoted disputed); new J11 Pablo Rosario and Pavlidis editorial splits disputed. See decisions and OPERATIONAL_MEMORY."
+  "last_checked_at": "2026-11-22",
+  "last_check_note": "J11 remains latest league comparison; J12 starts 27 Nov (Porto–Sporting 29 Nov, Benfica–Famalicão 30 Nov). Completed J1 Porto-Alverca, Benfica-Académico, Estrela-Sporting referee reviews by explicit multi-family expert evidence; 9 of 33 fully reviewed, 24 pending. New J1 confirmed missed yellow to Doué at 26m for Estrela-Sporting, plus material 5m FC Porto-Alverca VAR penalty expert dispute and Estrela-Sporting 52/71m disputes. J11 Benfica 6m/90+2m candidates retained pending. Zero is never inferred from absent analyst coverage, public referee totals withheld."
 }
