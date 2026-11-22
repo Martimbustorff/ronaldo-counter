@@ -2,7 +2,7 @@
   "season": "2026-27",
   "note": "Every played tracked match must exist here before a refereeing snapshot can be publishable.",
   "coverage_status": "baseline_backfill_incomplete",
-  "coverage_note": "As of 2026-11-08 all J10 and J11 tracked club matches finished, but expert evidence queue includes 14 earlier backfills and J10/J11 checks. Benfica-Alverca J10 researched with A BOLA/Record/O JOGO/Renascença/VAR and one confirmed missed yellow recorded internally. No referee public snapshot until exhaustive evidence threshold reached.\n2026-11-09: J11 Vitória–Porto extra source review, candidate/under review; full 6/33 complete gate unchanged.\n2026-11-15 audit: J11 discipline publishable and unchanged; J12 upcoming, referee 6/33 reviewed, Elimbi technical conflict downgraded confirmed to disputed, Froholdt/Pablo Rosario/Pavlidis disputed; referee publication gate still BLOCKED.",
+  "coverage_note": "As of 2026-11-08 all J10 and J11 tracked club matches finished, but expert evidence queue includes 14 earlier backfills and J10/J11 checks. Benfica-Alverca J10 researched with A BOLA/Record/O JOGO/Renascença/VAR and one confirmed missed yellow recorded internally. No referee public snapshot until exhaustive evidence threshold reached.\n2026-11-09: J11 Vitória–Porto extra source review, candidate/under review; full 6/33 complete gate unchanged.\n2026-11-15 audit: J11 discipline publishable and unchanged; J12 upcoming, referee 6/33 reviewed, Elimbi technical conflict downgraded confirmed to disputed, Froholdt/Pablo Rosario/Pavlidis disputed; referee publication gate still BLOCKED.\n2026-11-22: J12 has not started (begins 27 Nov); J11 discipline remains latest publishable unchanged. Retrospectively completed J1 referee analyses FC Porto-Alverca, Benfica-Académico and Estrela-Sporting from two independent named editorial families per match, with full incident-level provenance. Newly confirmed Estrela-Sporting 26m missed yellow; disputes Estrela-Sporting 52m red severity/71m goal and Porto-Alverca 5m VAR penalty. J11 Estrela-Benfica 6m and 90+2m single-family candidates; other 35m dispute persists. Referee J11 gate remains hard-blocked.",
   "matches": [
     {
       "match_id": "2026-09-09-moreirense-benfica",
@@ -1122,7 +1122,7 @@
       "tracked_club": "SL Benfica",
       "status": "completed",
       "review_status": "pending",
-      "review_last_checked_at": "2026-11-15",
+      "review_last_checked_at": "2026-11-22",
       "reviewed_sources": [
         {
           "source_family": "Liga Portugal official match",
@@ -1172,6 +1172,14 @@
           "url": "https://verdadedesportiva.pt/lances/2d28ce21-6598-40b5-92eb-3b1d4bb49a94",
           "coverage": "Pavlidis 35m yellow decision split 2-1 within same editorial source; not multi-publication confirmation.",
           "usable_for_confirmation": false
+        },
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "published_at": "2026-11-09",
+          "url": "https://www.abola.pt/noticias/benfica-sofreu-golo-ilegal-a-analise-de-pedro-henriques-ao-jogo-com-o-e-amadora-2026110900435868315",
+          "coverage": "Detailed 6m alleged missed caution, 35m Pavlidis independent context, 90+2m Lukebakio caution, technical VAR goal/penalty decisions",
+          "usable_for_confirmation": true
         }
       ],
       "searched_source_families": [
@@ -1188,7 +1196,182 @@
         "Liga Portugal / official",
         "FPF / official VAR"
       ],
-      "notes": "2026-11-08: Searched named-source families and official/VAR/video; specific expert verdicts recorded separately. Missing source analysis is NOT zero errors. Refereeing match remains pending full evidence threshold.\n2026-11-08 23:3x UTC: Rechecked specific named analyses from Pedro Henriques/A BOLA, Marco Ferreira/Jorge Faustino/Iturralde/Record, Coroado/Leirós/Fortunato/O JOGO, Renascença VAR Bola Branca, Verdade Desportiva, official VAR/FPF and VSPORTS; no auditable per-incident retrospective thresholds yet for this just-ended match. FotMob/Opta and FootyPulse/Heimspiel FT match data confirm cards/fouls but not refereeing-error verdicts. Remains PENDING; no zero errors inferred.\n2026-11-15: Pavlidis 35m potential missing yellow disputed; no independent confirmed error."
+      "notes": "2026-11-08: Searched named-source families and official/VAR/video; specific expert verdicts recorded separately. Missing source analysis is NOT zero errors. Refereeing match remains pending full evidence threshold.\n2026-11-08 23:3x UTC: Rechecked specific named analyses from Pedro Henriques/A BOLA, Marco Ferreira/Jorge Faustino/Iturralde/Record, Coroado/Leirós/Fortunato/O JOGO, Renascença VAR Bola Branca, Verdade Desportiva, official VAR/FPF and VSPORTS; no auditable per-incident retrospective thresholds yet for this just-ended match. FotMob/Opta and FootyPulse/Heimspiel FT match data confirm cards/fouls but not refereeing-error verdicts. Remains PENDING; no zero errors inferred.\n2026-11-15: Pavlidis 35m potential missing yellow disputed; no independent confirmed error.\n2026-11-22: Read full 9 Nov Pedro Henriques analysis. 6m Scholze foul/possible caution and 90+2m Lukebakio caution are CANDIDATE single-family, excluded from public totals. Existing 35m Pavlidis O JOGO split remains disputed. Review pending."
+    },
+    {
+      "match_id": "2026-08-08-estrela-sporting",
+      "played_at": "2026-08-08",
+      "competition_round": 1,
+      "comparison_game_number": 1,
+      "tracked_club": "Sporting CP",
+      "opponent": "CF Estrela da Amadora",
+      "status": "completed",
+      "result": "CF Estrela da Amadora 2-2 Sporting CP",
+      "referee": "João Gonçalves",
+      "var": "Tiago Martins",
+      "review_status": "complete",
+      "review_last_checked_at": "2026-11-22",
+      "reviewed_sources": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "published_at": "2026-08-09",
+          "url": "https://www.abola.pt/noticias/pedro-henriques-detalha-todos-os-lances-polemicos-do-estrela-da-amadora-sporting-2026080823504211539",
+          "coverage": "Retrospective review of all principal incidents: 14, 26, 30, 45, 52, 67, 71, 83 and stoppage",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "reviewer": "José Leirós",
+          "published_at": "2026-08-08",
+          "url": "https://rr.pt/bola-branca/noticia/amp/futebol-nacional/2026/08/08/nota-3-para-joao-goncalves-no-estrela-sporting-vermelho-por-mostrar-a-doue/481214/",
+          "coverage": "Explicit 26m unsanctioned yellow, 52m red/yellow controversy, 30m penalty, 71m goal",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Record / Iturralde González",
+          "reviewer": "Iturralde González",
+          "published_at": "2026-08-10",
+          "url": "https://verdadedesportiva.pt/jogos/b68c6dac-da50-48e5-9e8f-cfb4d16e9407",
+          "coverage": "30m no-penalty and 45m cancelled goal, attributed quotes and source links",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "O JOGO / Jorge Coroado and Fortunato Azevedo",
+          "reviewer": "Jorge Coroado; Fortunato Azevedo",
+          "published_at": "2026-08-09",
+          "url": "https://verdadedesportiva.pt/jogos/b68c6dac-da50-48e5-9e8f-cfb4d16e9407",
+          "coverage": "71m goal decision split, attributed source links",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Verdade Desportiva / match incident index",
+          "url": "https://verdadedesportiva.pt/jogos/b68c6dac-da50-48e5-9e8f-cfb4d16e9407",
+          "coverage": "Eight incidents and video references, provenance aggregation only",
+          "usable_for_confirmation": false
+        }
+      ],
+      "searched_source_families": [
+        "Pedro Henriques / A BOLA",
+        "Marco Ferreira / Record",
+        "Jorge Faustino / Record",
+        "Iturralde / Record",
+        "Jorge Coroado / O JOGO",
+        "José Leirós / O JOGO",
+        "Fortunato Azevedo / O JOGO",
+        "Renascença VAR Bola Branca",
+        "Verdade Desportiva",
+        "VSPORTS / video incident links",
+        "Liga Portugal / official",
+        "FPF / VAR official"
+      ],
+      "notes": "2026-11-22 independent A BOLA and Renascença full-incident review plus Record/O JOGO attribution via Verdade Desportiva. 26m missed Doué yellow CONFIRMED across A BOLA + Renascença. 52m potential red, 71m Estrela goal DISPUTED; 67m Doué second-yellow only A BOLA CANDIDATE. No implicit error-free inference. Physical player card counts unchanged; unshown hypothetical cards are refereeing-only."
+    },
+    {
+      "match_id": "2026-08-09-fc-porto-alverca",
+      "played_at": "2026-08-09",
+      "competition_round": 1,
+      "comparison_game_number": 1,
+      "tracked_club": "FC Porto",
+      "opponent": "FC Alverca",
+      "status": "completed",
+      "result": "FC Porto 2-0 FC Alverca",
+      "referee": "Luís Godinho",
+      "review_status": "complete",
+      "review_last_checked_at": "2026-11-22",
+      "reviewed_sources": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "published_at": "2026-08-10",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-aos-lances-mais-importantes-do-fc-porto-alverca-2026080923190157589",
+          "coverage": "Full match key VAR decisions 5m/11m/21m/28m/40m/58m/69m and sanctions",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "reviewer": "Tiago Antunes",
+          "published_at": "2026-08-09",
+          "url": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/08/09/nota-2-para-luis-godinho-no-fc-porto-alverca-penalti-mal-assinalado/481276/",
+          "coverage": "Explicit opposing ruling on VAR-awarded 5m penalty, other second-half calls",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Record / Marco Ferreira and Jorge Faustino (secondary report)",
+          "reviewer": "Marco Ferreira; Jorge Faustino",
+          "published_at": "2026-08-10",
+          "url": "https://foradejogo.pt/penaltis-porto-bem-assinalados-especialistas/111619/",
+          "coverage": "Secondary verbatim excerpts attribute support for awarded 5m and 40m penalties, plus 70m free kick complaint. Not treated as primary Record transcript.",
+          "usable_for_confirmation": false
+        }
+      ],
+      "searched_source_families": [
+        "Pedro Henriques / A BOLA",
+        "Marco Ferreira / Record",
+        "Jorge Faustino / Record",
+        "Iturralde / Record",
+        "Jorge Coroado / O JOGO",
+        "José Leirós / O JOGO",
+        "Fortunato Azevedo / O JOGO",
+        "Renascença VAR Bola Branca",
+        "Verdade Desportiva",
+        "VSPORTS",
+        "Liga Portugal / official",
+        "FPF / VAR official"
+      ],
+      "notes": "2026-11-22 A BOLA vs Renascença directly conflict on 5m VAR penalty: Pedro Henriques says correctly awarded; Tiago Antunes says incorrect, plus secondary Record quotes support correctness. Material DISPUTED decision, excluded. A BOLA 21m interrupted Porto attack and Record-secondary 70m erroneous free kick are CANDIDATE only. Both full A BOLA and Renascença expert reviews logged; no total errors=0 inferred."
+    },
+    {
+      "match_id": "2026-08-09-benfica-academico",
+      "played_at": "2026-08-09",
+      "competition_round": 1,
+      "comparison_game_number": 1,
+      "tracked_club": "SL Benfica",
+      "opponent": "Académico de Viseu FC",
+      "status": "completed",
+      "result": "SL Benfica 2-2 Académico de Viseu FC",
+      "referee": "David Silva",
+      "review_status": "complete",
+      "review_last_checked_at": "2026-11-22",
+      "reviewed_sources": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "published_at": "2026-08-10",
+          "url": "https://www.abola.pt/noticias/muitos-lances-na-area-pedro-henriques-analisa-casos-do-benfica-ac-viseu-2026080922561194065",
+          "coverage": "Retrospective all key incidents including 9m goal, 15/18/25/45+1 cautions, 42/70/83/90+4 penalties, 68m goal, 90+3 goal-line review; notes additional time concern",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "reviewer": "Tiago Rocha",
+          "published_at": "2026-08-09",
+          "url": "https://rr.pt/bola-branca/noticia/amp/futebol-nacional/2026/08/09/nota-4-para-david-silva-no-benfica-academico-nada-a-dizer-no-capitulo-disciplinar-e-tecnico/481291/",
+          "coverage": "Independent match disciplinary/technical review; explicitly assessed four yellows and major penalty calls; positive verdict on key rulings",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "VSPORTS / A BOLA embedded clips",
+          "url": "https://www.abola.pt/noticias/muitos-lances-na-area-pedro-henriques-analisa-casos-do-benfica-ac-viseu-2026080922561194065",
+          "coverage": "Video clips for 68m, 70m, 83m and 90+3m incidents, supporting evidence not adjudications",
+          "usable_for_confirmation": false
+        }
+      ],
+      "searched_source_families": [
+        "Pedro Henriques / A BOLA",
+        "Marco Ferreira / Record",
+        "Jorge Faustino / Record",
+        "Iturralde / Record",
+        "Jorge Coroado / O JOGO",
+        "José Leirós / O JOGO",
+        "Fortunato Azevedo / O JOGO",
+        "Renascença VAR Bola Branca",
+        "Verdade Desportiva",
+        "VSPORTS",
+        "Liga Portugal / official",
+        "FPF / VAR official"
+      ],
+      "notes": "2026-11-22 full retrospective Pedro Henriques plus independent Tiago Rocha Renascença for disciplinary, technical, principal penalty/VAR incidents. No confirmed missed sanction / capital refereeing error across cited material. A BOLA notes potentially insufficient added time 90m, not converted to a confirmed error because no independent adjudication. This is an evidence-reviewed match, not zero inferred from lack of reporting."
     }
   ]
 }
