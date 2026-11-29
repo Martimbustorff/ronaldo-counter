@@ -26,13 +26,6 @@
       "review_status": "pending_backfill"
     },
     {
-      "match_id": "2026-08-17-casa-pia-benfica",
-      "comparison_game_number": 2,
-      "tracked_club": "SL Benfica",
-      "opponent": "Casa Pia AC",
-      "review_status": "pending_backfill"
-    },
-    {
       "match_id": "2026-08-31-benfica-estoril",
       "comparison_game_number": 3,
       "tracked_club": "SL Benfica",
@@ -51,13 +44,6 @@
       "comparison_game_number": 3,
       "tracked_club": "Sporting CP",
       "opponent": "FC Alverca",
-      "review_status": "pending_backfill"
-    },
-    {
-      "match_id": "2026-08-28-rio-ave-sporting",
-      "comparison_game_number": 4,
-      "tracked_club": "Sporting CP",
-      "opponent": "Rio Ave FC",
       "review_status": "pending_backfill"
     },
     {
@@ -345,6 +331,34 @@
       ],
       "notes": "Recent final; no referee-error conclusion, all review families pending independent evidence.\n2026-11-08: A BOLA Pedro Henriques / Renascença José Leirós processed for Sporting; Porto videos located but untranscribed; Benfica post-match independent expert reviews still pending. No assumption of zero errors.\n2026-11-08 late: factual events independently reconciled; searched fresh Pedro Henriques/A BOLA, Record panel Marco Ferreira/Jorge Faustino/Iturralde, O JOGO panel Coroado/Leirós/Fortunato, Renascença VAR Bola Branca, Verdade Desportiva, FPF VAR and VSPORTS. No retrospective auditable named-per-incident verdict yet: leave entire refereeing perspective PENDING and exclude all unconfirmed decisions. Discipline J11 is a separate publishable milestone.\n2026-11-15: 35m Pavlidis yellow O JOGO expert split 2–1; logged as DISPUTED, no public totals.\n2026-11-22: Added full retrospective named A BOLA review; 2 isolated candidate disciplinary incidents require another independent analyst. Still pending.",
       "last_checked_at": "2026-11-22"
+    },
+    {
+      "match_id": "2026-11-29-fc-porto-sporting",
+      "played_at": "2026-11-29",
+      "competition_round": 12,
+      "comparison_game_number": 12,
+      "tracked_club": "FC Porto",
+      "opponent": "Sporting CP",
+      "status": "completed",
+      "review_status": "pending_evidence_review",
+      "referee": "João Pinheiro",
+      "var": "Tiago Martins",
+      "result": "FC Porto 2-0 Sporting CP",
+      "notes": "Final result verified; no named incident-level post-match adjudication available at check. No zero-error inference. 30m and 90+4m Sporting penalty appeals are unadjudicated watch candidates."
+    },
+    {
+      "match_id": "2026-11-29-fc-porto-sporting-sporting-perspective",
+      "played_at": "2026-11-29",
+      "competition_round": 12,
+      "comparison_game_number": 12,
+      "tracked_club": "Sporting CP",
+      "opponent": "FC Porto",
+      "status": "completed",
+      "review_status": "pending_evidence_review",
+      "referee": "João Pinheiro",
+      "var": "Tiago Martins",
+      "result": "FC Porto 2-0 Sporting CP",
+      "notes": "Final result verified; no named incident-level post-match adjudication available at check. No zero-error inference. 30m and 90+4m Sporting penalty appeals are unadjudicated watch candidates."
     }
   ],
   "already_complete_elsewhere": [
@@ -358,18 +372,20 @@
     "2026-08-09-fc-porto-alverca",
     "2026-08-09-benfica-academico",
     "2026-08-15-rio-ave-fc-porto",
-    "2026-08-14-sporting-vitoria"
+    "2026-08-14-sporting-vitoria",
+    "2026-08-17-casa-pia-benfica",
+    "2026-08-28-rio-ave-sporting"
   ],
   "source_for_fixture_backfill": "Primeira Liga 2026/27 results pages cross-checked against club fixture pages where available.",
   "last_checked_at": "2026-11-29",
-  "last_check_note": "J12 incomplete; classical fixture watch pending full-time verification, historical J2 Rio Ave–Porto and Sporting–Vitória reviewed with explicit named evidence; no inference of zero errors.",
+  "last_check_note": "J12 Porto–Sporting completed; two tracked perspectives added pending. Benfica plays 30 Nov. J2 Casa Pia–Benfica and J4 Rio Ave–Sporting reviewed in addition to prior two J2 backfills.",
   "next_match_watch": {
     "competition_round": 12,
     "played_at": "2026-11-29",
     "fixture": "FC Porto–Sporting CP",
     "referee": "João Pinheiro",
     "var": "Tiago Martins",
-    "status": "awaiting_verified_full_time_and_postmatch_evidence",
+    "status": "completed_pending_evidence_review",
     "tracked_clubs": [
       "FC Porto",
       "Sporting CP"
@@ -381,7 +397,7 @@
       "https://www.flashscore.pt/noticias/futebol-taca-de-portugal-jornada-ao-vivo-fabio-carvalho-marca-varela-bisa-levante-empata-e-surpresas-na-champions-asiatica/K05tVgyR/",
       "https://news.vsports.pt/2026/11/25/liga-betclic-joao-pinheiro-no-classico-entre-fc-porto-e-sporting/"
     ],
-    "notes": "Live feeds had inconsistent freshness (zerozero at 50m, Flashscore live headlines through 90+4m and reported late goal); no independently reconciled FT player/staff card events or foul totals. O Gol mirrors zerozero and is not independent. Do not ingest partial metrics or assume no cards. Benfica–Famalicão scheduled 2026-11-30 20:15; J11 remains latest equalised snapshot. No usable current named post-match adjudication found in A BOLA, Record, O JOGO, Renascença, Verdade Desportiva or official/VAR searches. Both perspectives must enter the played queue after full-time confirmation.",
+    "notes": "Final score independently established by Record and Infocul. Player card counts and fouls not independently available in full-time feeds. Paulo Ferreira assistant coach red verified in both and excluded from player dismissals. Earlier zerozero/O Gol partial snapshots remain unsuitable. Benfica–Famalicão 30 Nov 20:15.",
     "candidate_incidents": [
       {
         "minute": "30",
@@ -394,6 +410,23 @@
         "incident": "Sporting penalty appeal; referee played on",
         "source": "https://www.flashscore.pt/noticias/futebol-taca-de-portugal-jornada-ao-vivo-fabio-carvalho-marca-varela-bisa-levante-empata-e-surpresas-na-champions-asiatica/K05tVgyR/",
         "status": "candidate_unadjudicated"
+      }
+    ],
+    "result": "FC Porto 2-0 Sporting CP",
+    "full_time_sources": [
+      "https://www.record.pt/jogos-em-direto/169866/fc-porto-vs-sporting",
+      "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/"
+    ],
+    "verified_staff_events": [
+      {
+        "club": "Sporting CP",
+        "subject_type": "staff",
+        "subject": "Paulo Ferreira",
+        "card": "direct_red",
+        "sources": [
+          "https://www.record.pt/multimedia/fotogalerias/detalhe/o-ambiente-aqueceu-nos-bancos-e-paulo-ferreira-acabou-expulso-no-fc-porto-sporting",
+          "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/"
+        ]
       }
     ]
   }
