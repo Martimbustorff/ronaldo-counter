@@ -4,9 +4,121 @@
   "as_of": "2026-10-12",
   "publishable": false,
   "blocking_reasons": [
-    "Earlier tracked-match backfill is incomplete",
-    "J7 and J8 match evidence thresholds are not fully met"
+    "12 tracked perspectives pending evidence-threshold review.",
+    "2026-08-23-fc-porto-arouca: outstanding independent named expert/official evidence",
+    "2026-08-29-academico-fc-porto: outstanding independent named expert/official evidence",
+    "2026-09-04-fc-porto-moreirense: outstanding independent named expert/official evidence",
+    "2026-08-31-benfica-estoril: outstanding independent named expert/official evidence",
+    "2026-09-05-maritimo-benfica: outstanding independent named expert/official evidence",
+    "2026-08-22-sporting-alverca: outstanding independent named expert/official evidence",
+    "2026-09-05-sporting-nacional: outstanding independent named expert/official evidence",
+    "2026-09-20-fc-porto-benfica: outstanding independent named expert/official evidence",
+    "2026-09-20-fc-porto-benfica-benfica-perspective: outstanding independent named expert/official evidence",
+    "2026-10-09-braga-sporting: outstanding independent named expert/official evidence",
+    "2026-10-10-maritimo-fc-porto: outstanding independent named expert/official evidence",
+    "2026-10-11-benfica-vitoria-sc: outstanding independent named expert/official evidence"
   ],
   "public_totals": {},
-  "note": "Do not infer zero errors from missing review. Candidate/disputed excluded."
+  "note": "Do not infer zero errors from missing review. Candidate/disputed excluded.\n2026-11-29 retrospective review: scoped match coverage and decision exclusions refreshed; no public totals.",
+  "reviewed_matches": 12,
+  "played_matches_in_scope": 24,
+  "pending_match_ids": [
+    "2026-08-23-fc-porto-arouca",
+    "2026-08-29-academico-fc-porto",
+    "2026-09-04-fc-porto-moreirense",
+    "2026-08-31-benfica-estoril",
+    "2026-09-05-maritimo-benfica",
+    "2026-08-22-sporting-alverca",
+    "2026-09-05-sporting-nacional",
+    "2026-09-20-fc-porto-benfica",
+    "2026-09-20-fc-porto-benfica-benfica-perspective",
+    "2026-10-09-braga-sporting",
+    "2026-10-10-maritimo-fc-porto",
+    "2026-10-11-benfica-vitoria-sc"
+  ],
+  "confirmed_decisions_not_yet_public": [
+    {
+      "decision_id": "2026-09-12-casa-pia-fc-porto-45+4m-missed-kaly-yellow",
+      "tracked_club": "FC Porto",
+      "direction": "against"
+    },
+    {
+      "decision_id": "2026-09-13-benfica-gil-vicente-18m-missed-card",
+      "tracked_club": "SL Benfica",
+      "direction": "against"
+    },
+    {
+      "decision_id": "2026-09-13-benfica-gil-vicente-67m-missed-free-kick",
+      "tracked_club": "SL Benfica",
+      "direction": "against"
+    },
+    {
+      "decision_id": "2026-09-13-famalicao-sporting-7m-missed-penalty",
+      "tracked_club": "Sporting CP",
+      "direction": "against"
+    },
+    {
+      "decision_id": "2026-09-19-sporting-arouca-25m-missed-yellow",
+      "tracked_club": "Sporting CP",
+      "direction": "against"
+    },
+    {
+      "decision_id": "2026-08-29-academico-fc-porto-57m-kahraman-yellow",
+      "tracked_club": "FC Porto",
+      "direction": "against"
+    },
+    {
+      "decision_id": "2026-08-08-estrela-sporting-26m-doue-missed-yellow",
+      "tracked_club": "Sporting CP",
+      "direction": "against"
+    },
+    {
+      "decision_id": "2026-08-14-sporting-vitoria-39m-maxi-missed-yellow",
+      "tracked_club": "Sporting CP",
+      "direction": "for"
+    },
+    {
+      "decision_id": "2026-08-14-sporting-vitoria-62m-joao-mendes-missed-yellow",
+      "tracked_club": "Sporting CP",
+      "direction": "against"
+    }
+  ],
+  "excluded_unconfirmed_decisions": {
+    "candidate": [
+      "2026-09-09-moreirense-benfica-12m-missed-maracas-yellow",
+      "2026-09-09-moreirense-benfica-69m-missed-lukebakio-yellow",
+      "2026-09-12-casa-pia-fc-porto-30m-missed-foul",
+      "2026-09-13-famalicao-sporting-33m-missed-foul-yellow",
+      "2026-09-13-famalicao-sporting-59m-missed-yellow",
+      "2026-09-19-sporting-arouca-28m-missed-yellow",
+      "2026-10-09-braga-sporting-20m-missed-yellow",
+      "2026-10-11-benfica-vitoria-9m-penalty",
+      "2026-08-29-academico-fc-porto-33m-froholdt-yellow",
+      "2026-08-29-academico-fc-porto-35m-antonio-correia-yellow",
+      "2026-08-08-estrela-sporting-67m-doue-second-yellow",
+      "2026-08-09-fc-porto-alverca-21m-line-out-incorrect",
+      "2026-08-09-fc-porto-alverca-70m-phantom-foul",
+      "2026-08-15-rio-ave-fc-porto-42m-gul-missed-yellow",
+      "2026-08-14-sporting-vitoria-6m-camara-missed-yellow",
+      "2026-08-14-sporting-vitoria-45+2m-mukendi-missed-yellow",
+      "2026-08-17-casa-pia-benfica-44m-lenglet-missed-foul",
+      "2026-08-17-casa-pia-benfica-78m-david-sousa-missed-foul",
+      "2026-08-17-casa-pia-benfica-87m-rios-missed-yellow",
+      "2026-08-28-rio-ave-sporting-33m-inacio-missed-yellow"
+    ],
+    "disputed": [
+      "2026-09-09-moreirense-benfica-44m-penalty",
+      "2026-09-12-casa-pia-fc-porto-1m-penalty",
+      "2026-10-09-braga-sporting-48m-doumbia-handball",
+      "2026-10-10-maritimo-porto-20m-froholdt",
+      "2026-08-29-academico-fc-porto-30m-andre-silva-yellow",
+      "2026-08-08-estrela-sporting-52m-doue-yellow-vs-red",
+      "2026-08-08-estrela-sporting-71m-estrela-goal-quaresma",
+      "2026-08-09-fc-porto-alverca-5m-var-penalty",
+      "2026-08-14-sporting-vitoria-38m-rivas-yellow",
+      "2026-08-14-sporting-vitoria-78m-gustavo-yellow-v-red",
+      "2026-08-17-casa-pia-benfica-23m-gabi-missed-yellow",
+      "2026-08-28-rio-ave-sporting-15m-suarez-missed-yellow"
+    ]
+  }
 }
