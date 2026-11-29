@@ -1662,6 +1662,157 @@
         }
       ],
       "notes": "Dissent on sanction; no confirmed red error."
+    },
+    {
+      "decision_id": "2026-08-17-casa-pia-benfica-23m-gabi-missed-yellow",
+      "match_id": "2026-08-17-casa-pia-benfica",
+      "tracked_club": "SL Benfica",
+      "minute": "23",
+      "incident": "Gabi Pereira challenge on Sudakov; no caution (A BOLA minute 24)",
+      "direction": "against",
+      "status": "disputed",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/pedro-henriques-analisa-arbitragem-positiva-mas-com-falhas-no-casa-pia-benfica-2026081722534980070",
+          "verdict": "error"
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "reviewer": "José Leirós",
+          "url": "https://rr.pt/bola-branca/noticia/amp/futebol-nacional/2026/08/17/nota-4-para-joao-pinheiro-boa-arbitragem/482148/",
+          "verdict": "error"
+        },
+        {
+          "source_family": "Jorge Coroado / O JOGO",
+          "reviewer": "Jorge Coroado",
+          "url": "https://verdadedesportiva.pt/jogos/bb15c166-c8c3-4154-891a-c0a978314f0d",
+          "verdict": "no_error",
+          "access_note": "Attributed print analysis; original access restricted."
+        },
+        {
+          "source_family": "José Leirós / O JOGO",
+          "reviewer": "José Leirós",
+          "url": "https://verdadedesportiva.pt/jogos/bb15c166-c8c3-4154-891a-c0a978314f0d",
+          "verdict": "error",
+          "access_note": "Attributed print analysis; original access restricted."
+        },
+        {
+          "source_family": "Fortunato Azevedo / O JOGO",
+          "reviewer": "Fortunato Azevedo",
+          "url": "https://verdadedesportiva.pt/jogos/bb15c166-c8c3-4154-891a-c0a978314f0d",
+          "verdict": "error",
+          "access_note": "Attributed print analysis; original access restricted."
+        }
+      ],
+      "notes": "Coroado explicitly rejects foul; material dissent, despite agreement of other named experts. Leirós is same person across RR/O JOGO, not independent votes."
+    },
+    {
+      "decision_id": "2026-08-17-casa-pia-benfica-44m-lenglet-missed-foul",
+      "match_id": "2026-08-17-casa-pia-benfica",
+      "tracked_club": "SL Benfica",
+      "minute": "44",
+      "incident": "Lenglet challenge on Kevin Prieto; missed free kick near area",
+      "direction": "for",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/pedro-henriques-analisa-arbitragem-positiva-mas-com-falhas-no-casa-pia-benfica-2026081722534980070",
+          "verdict": "error"
+        }
+      ],
+      "notes": "One source family."
+    },
+    {
+      "decision_id": "2026-08-17-casa-pia-benfica-78m-david-sousa-missed-foul",
+      "match_id": "2026-08-17-casa-pia-benfica",
+      "tracked_club": "SL Benfica",
+      "minute": "78",
+      "incident": "David Sousa holds Prestianni; missed free kick",
+      "direction": "against",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/pedro-henriques-analisa-arbitragem-positiva-mas-com-falhas-no-casa-pia-benfica-2026081722534980070",
+          "verdict": "error"
+        }
+      ],
+      "notes": "One source family."
+    },
+    {
+      "decision_id": "2026-08-17-casa-pia-benfica-87m-rios-missed-yellow",
+      "match_id": "2026-08-17-casa-pia-benfica",
+      "tracked_club": "SL Benfica",
+      "minute": "87",
+      "incident": "Richard Ríos tactical foul on Ofori; no caution",
+      "direction": "for",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/pedro-henriques-analisa-arbitragem-positiva-mas-com-falhas-no-casa-pia-benfica-2026081722534980070",
+          "verdict": "error"
+        }
+      ],
+      "notes": "One explicit incident-level source; general RR assessment does not corroborate this specific missed card."
+    },
+    {
+      "decision_id": "2026-08-28-rio-ave-sporting-15m-suarez-missed-yellow",
+      "match_id": "2026-08-28-rio-ave-sporting",
+      "tracked_club": "Sporting CP",
+      "minute": "15",
+      "incident": "Luis Suárez contact on Petrasso; no caution",
+      "direction": "for",
+      "status": "disputed",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-a-arbitragem-do-rio-ave-sporting-2026082815263238088",
+          "verdict": "error"
+        },
+        {
+          "source_family": "Jorge Faustino / Record",
+          "reviewer": "Jorge Faustino",
+          "url": "https://www.record.pt/jogos-em-direto/detalhe/169798/rio-ave-vs-sporting/posjogo/casosdearbitragem",
+          "verdict": "error",
+          "evidence_url": "https://verdadedesportiva.pt/lances/744f578d-4213-4da9-b467-c9a0fb83a156",
+          "access_note": "Attributed quotation; original premium metadata verified."
+        },
+        {
+          "source_family": "Marco Ferreira / Record",
+          "reviewer": "Marco Ferreira",
+          "url": "https://www.record.pt/jogos-em-direto/detalhe/169798/rio-ave-vs-sporting/posjogo/casosdearbitragem",
+          "verdict": "no_error",
+          "evidence_url": "https://verdadedesportiva.pt/lances/744f578d-4213-4da9-b467-c9a0fb83a156",
+          "access_note": "Attributed quotation."
+        }
+      ],
+      "notes": "Explicit dissent despite two analysts supporting caution; exclude."
+    },
+    {
+      "decision_id": "2026-08-28-rio-ave-sporting-33m-inacio-missed-yellow",
+      "match_id": "2026-08-28-rio-ave-sporting",
+      "tracked_club": "Sporting CP",
+      "minute": "33",
+      "incident": "Gonçalo Inácio challenge on Blesa; no caution",
+      "direction": "for",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-a-arbitragem-do-rio-ave-sporting-2026082815263238088",
+          "verdict": "error"
+        }
+      ],
+      "notes": "One source family; no inferred corroboration."
     }
   ]
 }
