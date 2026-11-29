@@ -23,6 +23,16 @@
           "url": "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/",
           "independence_group": "Infocul",
           "claims": {}
+        },
+        {
+          "url": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/12/7",
+          "independence_group": "Liga Portugal",
+          "claims": {}
+        },
+        {
+          "url": "https://www.noticiasaominuto.com/desporto/3091378/em-direto-derbi-do-funchal-abre-jornada-com-holofotes-para-o-classico",
+          "independence_group": "Notícias ao Minuto",
+          "claims": {}
         }
       ],
       "known_staff_events": [
@@ -35,6 +45,19 @@
             "https://www.record.pt/multimedia/fotogalerias/detalhe/o-ambiente-aqueceu-nos-bancos-e-paulo-ferreira-acabou-expulso-no-fc-porto-sporting",
             "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/"
           ]
+        }
+      ],
+      "rejected_stats_sources": [
+        {
+          "source": "https://www.sportmarge.com/football/match/fc-porto-vs-sporting-clube-de-portugal-primeira-liga-nov-29-2026/stats/",
+          "claimed": {
+            "fouls": "11-12",
+            "yellows": "2-2",
+            "possession": "51%-49%",
+            "shots": "12-11"
+          },
+          "status": "rejected_unreliable",
+          "reason": "Contradicts Record full-time possession 27%-73% and shots 16-8; no player card events; generic timeline contains only half/full-time whistles. Not accepted as a verified source for discipline."
         }
       ]
     },
@@ -59,6 +82,16 @@
           "url": "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/",
           "independence_group": "Infocul",
           "claims": {}
+        },
+        {
+          "url": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/12/7",
+          "independence_group": "Liga Portugal",
+          "claims": {}
+        },
+        {
+          "url": "https://www.noticiasaominuto.com/desporto/3091378/em-direto-derbi-do-funchal-abre-jornada-com-holofotes-para-o-classico",
+          "independence_group": "Notícias ao Minuto",
+          "claims": {}
         }
       ],
       "known_staff_events": [
@@ -72,12 +105,25 @@
             "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/"
           ]
         }
+      ],
+      "rejected_stats_sources": [
+        {
+          "source": "https://www.sportmarge.com/football/match/fc-porto-vs-sporting-clube-de-portugal-primeira-liga-nov-29-2026/stats/",
+          "claimed": {
+            "fouls": "11-12",
+            "yellows": "2-2",
+            "possession": "51%-49%",
+            "shots": "12-11"
+          },
+          "status": "rejected_unreliable",
+          "reason": "Contradicts Record full-time possession 27%-73% and shots 16-8; no player card events; generic timeline contains only half/full-time whistles. Not accepted as a verified source for discipline."
+        }
       ]
     }
   ],
   "last_cleared_milestone": 11,
   "last_cleared_at": "2026-11-08",
-  "note": "J11 all three tracked games completed and match-level discipline verified to two independent source groups where relevant: Sporting-Moreirense 10-8 fouls and 0-0 player yellows; Vitória-Porto Porto 11/4 player yellows vs Vitória 13/2; Estrela-Benfica Benfica 12 fouls, 0 player yellows vs Estrela 15 fouls, 2 player yellows. Estrela coach Pepa and Benfica coach Marco Silva have 1 staff yellow each (excluded). Prior provisional Alisson Souza club-side misclassification was corrected; player is Estrela. worldfootball mixed aggregates of 3/1 yellows include coach cards; independent FootyPulse/FotMob player event split 2/0. Verified match and conflict provenance in discipline/matches.json. No pending match perspectives; J11 can now be published after snapshot recomputation.\n2026-11-15 checkpoint: latest three-club equalised comparison remains J11 (7-8 Nov games); no new J12 league games by 15 Nov; J11 snapshot verified/publishable unchanged. Referee subjective errors do not alter the officially shown disciplinary card dataset.\n2026-11-22: J12 starts 27 Nov; no new league match played by tracked clubs since completed J11, discipline match-level numbers unchanged and snapshot/011 remains publishable. 20–22 Nov Portuguese Cup matches are out-of-scope. Do not regenerate infographic until 12 games each.\n2026-11-29: J12 incomplete for all three clubs; Benfica plays 30 Nov. Porto–Sporting live feed material staged in next_match_watch; no validated full-time metrics. J11 unchanged; no J12 infographic.\n2026-11-29 final check: FC Porto 2–0 Sporting confirmed by Record and Infocul. Paulo Ferreira Sporting assistant coach red confirmed; exclude from player counts. Full-time fouls and complete player-card chronology not verified. Both played perspectives pending; no J12 publication.",
+  "note": "J11 all three tracked games completed and match-level discipline verified to two independent source groups where relevant: Sporting-Moreirense 10-8 fouls and 0-0 player yellows; Vitória-Porto Porto 11/4 player yellows vs Vitória 13/2; Estrela-Benfica Benfica 12 fouls, 0 player yellows vs Estrela 15 fouls, 2 player yellows. Estrela coach Pepa and Benfica coach Marco Silva have 1 staff yellow each (excluded). Prior provisional Alisson Souza club-side misclassification was corrected; player is Estrela. worldfootball mixed aggregates of 3/1 yellows include coach cards; independent FootyPulse/FotMob player event split 2/0. Verified match and conflict provenance in discipline/matches.json. No pending match perspectives; J11 can now be published after snapshot recomputation.\n2026-11-15 checkpoint: latest three-club equalised comparison remains J11 (7-8 Nov games); no new J12 league games by 15 Nov; J11 snapshot verified/publishable unchanged. Referee subjective errors do not alter the officially shown disciplinary card dataset.\n2026-11-22: J12 starts 27 Nov; no new league match played by tracked clubs since completed J11, discipline match-level numbers unchanged and snapshot/011 remains publishable. 20–22 Nov Portuguese Cup matches are out-of-scope. Do not regenerate infographic until 12 games each.\n2026-11-29: J12 incomplete for all three clubs; Benfica plays 30 Nov. Porto–Sporting live feed material staged in next_match_watch; no validated full-time metrics. J11 unchanged; no J12 infographic.\n2026-11-29 final check: FC Porto 2–0 Sporting confirmed by Record and Infocul. Paulo Ferreira Sporting assistant coach red confirmed; exclude from player counts. Full-time fouls and complete player-card chronology not verified. Both played perspectives pending; no J12 publication.\nOfficial Liga match page independently confirms 2–0; Notícias ao Minuto 22:33 confirms final result, staff red and disallowed Borja Sainz late goal. SportMarge figures rejected due to inconsistent full-time match statistics and no player events.",
   "last_checked_at": "2026-11-29",
   "next_match_watch": {
     "competition_round": 12,
@@ -101,7 +147,9 @@
     "result": "FC Porto 2-0 Sporting CP",
     "full_time_sources": [
       "https://www.record.pt/jogos-em-direto/169866/fc-porto-vs-sporting",
-      "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/"
+      "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/",
+      "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/12/7",
+      "https://www.noticiasaominuto.com/desporto/3091378/em-direto-derbi-do-funchal-abre-jornada-com-holofotes-para-o-classico"
     ],
     "verified_staff_events": [
       {
@@ -113,6 +161,19 @@
           "https://www.record.pt/multimedia/fotogalerias/detalhe/o-ambiente-aqueceu-nos-bancos-e-paulo-ferreira-acabou-expulso-no-fc-porto-sporting",
           "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/"
         ]
+      }
+    ],
+    "rejected_stats_sources": [
+      {
+        "source": "https://www.sportmarge.com/football/match/fc-porto-vs-sporting-clube-de-portugal-primeira-liga-nov-29-2026/stats/",
+        "claimed": {
+          "fouls": "11-12",
+          "yellows": "2-2",
+          "possession": "51%-49%",
+          "shots": "12-11"
+        },
+        "status": "rejected_unreliable",
+        "reason": "Contradicts Record full-time possession 27%-73% and shots 16-8; no player card events; generic timeline contains only half/full-time whistles. Not accepted as a verified source for discipline."
       }
     ]
   }
