@@ -1442,6 +1442,226 @@
         }
       ],
       "notes": "One editorial source; not a confirmed error. Shown-card discipline totals unchanged."
+    },
+    {
+      "decision_id": "2026-08-15-rio-ave-fc-porto-42m-gul-missed-yellow",
+      "match_id": "2026-08-15-rio-ave-fc-porto",
+      "tracked_club": "FC Porto",
+      "minute": "42",
+      "incident": "Deniz Gül deliberate arm contact on Diogo Nascimento; missed caution",
+      "direction": "for",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-a-arbitragem-do-rio-ave-fc-porto-2026081510222801286",
+          "verdict": "error"
+        },
+        {
+          "source_family": "JORNADA.pt",
+          "reviewer": "Silvestre Chícharo",
+          "url": "https://www.ajornada.pt/noticias/var-acerta-no-golo-anulado-penaltis-nao-se-confirmam-e-descontos-ficam-curtos",
+          "verdict": "error"
+        }
+      ],
+      "notes": "Renascença explicitly describes no noteworthy incidents; no specific verdict on this caution. JORNADA analysis closely parallels A BOLA; independence not established; retain candidate."
+    },
+    {
+      "decision_id": "2026-08-14-sporting-vitoria-6m-camara-missed-yellow",
+      "match_id": "2026-08-14-sporting-vitoria",
+      "tracked_club": "Sporting CP",
+      "minute": "6",
+      "incident": "Camara handball interrupts Sporting counterattack; no caution",
+      "direction": "against",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Jorge Coroado / O JOGO",
+          "reviewer": "Jorge Coroado",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "verdict": "error",
+          "access_note": "Attributed print analysis 15 Aug via Verdade Desportiva; not a separate editorial family."
+        },
+        {
+          "source_family": "José Leirós / O JOGO",
+          "reviewer": "José Leirós",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "verdict": "error",
+          "access_note": "Attributed print analysis 15 Aug via Verdade Desportiva; not a separate editorial family."
+        },
+        {
+          "source_family": "Fortunato Azevedo / O JOGO",
+          "reviewer": "Fortunato Azevedo",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "verdict": "error",
+          "access_note": "Attributed print analysis 15 Aug via Verdade Desportiva; not a separate editorial family."
+        }
+      ],
+      "notes": "Only one editorial family despite three reviewers."
+    },
+    {
+      "decision_id": "2026-08-14-sporting-vitoria-38m-rivas-yellow",
+      "match_id": "2026-08-14-sporting-vitoria",
+      "tracked_club": "Sporting CP",
+      "minute": "38",
+      "incident": "Yellow shown to Óscar Rivas challenged as unwarranted",
+      "direction": "for",
+      "status": "disputed",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-a-arbitragem-do-sporting-v-guimaraes-2026081422281660318",
+          "verdict": "error"
+        },
+        {
+          "source_family": "Jorge Coroado / O JOGO",
+          "reviewer": "Jorge Coroado",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "verdict": "no_error",
+          "access_note": "Attributed print analysis 15 Aug via Verdade Desportiva; not a separate editorial family."
+        },
+        {
+          "source_family": "José Leirós / O JOGO",
+          "reviewer": "José Leirós",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "verdict": "no_error",
+          "access_note": "Attributed print analysis 15 Aug via Verdade Desportiva; not a separate editorial family."
+        },
+        {
+          "source_family": "Fortunato Azevedo / O JOGO",
+          "reviewer": "Fortunato Azevedo",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "verdict": "no_error",
+          "access_note": "Attributed print analysis 15 Aug via Verdade Desportiva; not a separate editorial family."
+        }
+      ],
+      "notes": "Direct disagreement; aggregator majority is not S360 confirmation."
+    },
+    {
+      "decision_id": "2026-08-14-sporting-vitoria-39m-maxi-missed-yellow",
+      "match_id": "2026-08-14-sporting-vitoria",
+      "tracked_club": "Sporting CP",
+      "minute": "39",
+      "incident": "Maxi Araújo challenge on Gustavo Silva; foul and caution omitted",
+      "direction": "for",
+      "status": "confirmed",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-a-arbitragem-do-sporting-v-guimaraes-2026081422281660318",
+          "verdict": "error"
+        },
+        {
+          "source_family": "Iturralde / Record",
+          "reviewer": "Iturralde González",
+          "url": "https://www.record.pt/futebol/arbitragem/detalhe/sem-penaltis-e-cartoes-por-mostrar-em-alvalade-a-analise-de-iturralde-gonzalez",
+          "verdict": "error",
+          "evidence_url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "access_note": "Record original metadata verified; full incident quotation accessed via Verdade Desportiva."
+        }
+      ],
+      "notes": "Two named independent editorial families agree missed caution; actual discipline unchanged."
+    },
+    {
+      "decision_id": "2026-08-14-sporting-vitoria-45+2m-mukendi-missed-yellow",
+      "match_id": "2026-08-14-sporting-vitoria",
+      "tracked_club": "Sporting CP",
+      "minute": "45+2",
+      "incident": "Beni Mukendi challenge on Geny Catamo; missed caution",
+      "direction": "against",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Jorge Coroado / O JOGO",
+          "reviewer": "Jorge Coroado",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "verdict": "error",
+          "access_note": "Attributed print analysis 15 Aug via Verdade Desportiva; not a separate editorial family."
+        },
+        {
+          "source_family": "José Leirós / O JOGO",
+          "reviewer": "José Leirós",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "verdict": "error",
+          "access_note": "Attributed print analysis 15 Aug via Verdade Desportiva; not a separate editorial family."
+        },
+        {
+          "source_family": "Fortunato Azevedo / O JOGO",
+          "reviewer": "Fortunato Azevedo",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "verdict": "error",
+          "access_note": "Attributed print analysis 15 Aug via Verdade Desportiva; not a separate editorial family."
+        }
+      ],
+      "notes": "Only O JOGO family; exclude."
+    },
+    {
+      "decision_id": "2026-08-14-sporting-vitoria-62m-joao-mendes-missed-yellow",
+      "match_id": "2026-08-14-sporting-vitoria",
+      "tracked_club": "Sporting CP",
+      "minute": "62",
+      "incident": "João Mendes challenge on Geny Catamo; no caution",
+      "direction": "against",
+      "status": "confirmed",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-a-arbitragem-do-sporting-v-guimaraes-2026081422281660318",
+          "verdict": "error"
+        },
+        {
+          "source_family": "Iturralde / Record",
+          "reviewer": "Iturralde González",
+          "url": "https://www.record.pt/futebol/arbitragem/detalhe/sem-penaltis-e-cartoes-por-mostrar-em-alvalade-a-analise-de-iturralde-gonzalez",
+          "verdict": "error",
+          "evidence_url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "access_note": "Record original metadata verified; full incident quotation accessed via Verdade Desportiva."
+        }
+      ],
+      "notes": "Both agree at least a caution was required; Iturralde raises possible red, not a separate confirmed red error."
+    },
+    {
+      "decision_id": "2026-08-14-sporting-vitoria-78m-gustavo-yellow-v-red",
+      "match_id": "2026-08-14-sporting-vitoria",
+      "tracked_club": "Sporting CP",
+      "minute": "78",
+      "incident": "Gustavo Silva shown yellow; possible direct red",
+      "direction": "against",
+      "status": "disputed",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-a-arbitragem-do-sporting-v-guimaraes-2026081422281660318",
+          "verdict": "no_error"
+        },
+        {
+          "source_family": "Jorge Coroado / O JOGO",
+          "reviewer": "Jorge Coroado",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "verdict": "error",
+          "access_note": "Attributed print analysis 15 Aug via Verdade Desportiva; not a separate editorial family."
+        },
+        {
+          "source_family": "José Leirós / O JOGO",
+          "reviewer": "José Leirós",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "verdict": "no_error",
+          "access_note": "Attributed print analysis 15 Aug via Verdade Desportiva; not a separate editorial family."
+        },
+        {
+          "source_family": "Fortunato Azevedo / O JOGO",
+          "reviewer": "Fortunato Azevedo",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "verdict": "no_error",
+          "access_note": "Attributed print analysis 15 Aug via Verdade Desportiva; not a separate editorial family."
+        }
+      ],
+      "notes": "Dissent on sanction; no confirmed red error."
     }
   ]
 }
