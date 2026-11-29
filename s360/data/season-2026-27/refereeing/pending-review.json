@@ -397,7 +397,7 @@
       "https://www.flashscore.pt/noticias/futebol-taca-de-portugal-jornada-ao-vivo-fabio-carvalho-marca-varela-bisa-levante-empata-e-surpresas-na-champions-asiatica/K05tVgyR/",
       "https://news.vsports.pt/2026/11/25/liga-betclic-joao-pinheiro-no-classico-entre-fc-porto-e-sporting/"
     ],
-    "notes": "Final score independently established by Record and Infocul. Player card counts and fouls not independently available in full-time feeds. Paulo Ferreira assistant coach red verified in both and excluded from player dismissals. Earlier zerozero/O Gol partial snapshots remain unsuitable. Benfica–Famalicão 30 Nov 20:15.",
+    "notes": "Final score independently established by Record and Infocul. Player card counts and fouls not independently available in full-time feeds. Paulo Ferreira assistant coach red verified in both and excluded from player dismissals. Earlier zerozero/O Gol partial snapshots remain unsuitable. Benfica–Famalicão 30 Nov 20:15. Official Liga page and Notícias ao Minuto confirm final. Late Borja Sainz goal disallowed for offside; no expert adjudication yet.",
     "candidate_incidents": [
       {
         "minute": "30",
@@ -415,7 +415,9 @@
     "result": "FC Porto 2-0 Sporting CP",
     "full_time_sources": [
       "https://www.record.pt/jogos-em-direto/169866/fc-porto-vs-sporting",
-      "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/"
+      "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/",
+      "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/12/7",
+      "https://www.noticiasaominuto.com/desporto/3091378/em-direto-derbi-do-funchal-abre-jornada-com-holofotes-para-o-classico"
     ],
     "verified_staff_events": [
       {
