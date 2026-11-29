@@ -2,7 +2,7 @@
   "season": "2026-27",
   "note": "Every played tracked match must exist here before a refereeing snapshot can be publishable.",
   "coverage_status": "baseline_backfill_incomplete",
-  "coverage_note": "As of 2026-11-08 all J10 and J11 tracked club matches finished, but expert evidence queue includes 14 earlier backfills and J10/J11 checks. Benfica-Alverca J10 researched with A BOLA/Record/O JOGO/Renascença/VAR and one confirmed missed yellow recorded internally. No referee public snapshot until exhaustive evidence threshold reached.\n2026-11-09: J11 Vitória–Porto extra source review, candidate/under review; full 6/33 complete gate unchanged.\n2026-11-15 audit: J11 discipline publishable and unchanged; J12 upcoming, referee 6/33 reviewed, Elimbi technical conflict downgraded confirmed to disputed, Froholdt/Pablo Rosario/Pavlidis disputed; referee publication gate still BLOCKED.\n2026-11-22: J12 has not started (begins 27 Nov); J11 discipline remains latest publishable unchanged. Retrospectively completed J1 referee analyses FC Porto-Alverca, Benfica-Académico and Estrela-Sporting from two independent named editorial families per match, with full incident-level provenance. Newly confirmed Estrela-Sporting 26m missed yellow; disputes Estrela-Sporting 52m red severity/71m goal and Porto-Alverca 5m VAR penalty. J11 Estrela-Benfica 6m and 90+2m single-family candidates; other 35m dispute persists. Referee J11 gate remains hard-blocked.",
+  "coverage_note": "As of 2026-11-08 all J10 and J11 tracked club matches finished, but expert evidence queue includes 14 earlier backfills and J10/J11 checks. Benfica-Alverca J10 researched with A BOLA/Record/O JOGO/Renascença/VAR and one confirmed missed yellow recorded internally. No referee public snapshot until exhaustive evidence threshold reached.\n2026-11-09: J11 Vitória–Porto extra source review, candidate/under review; full 6/33 complete gate unchanged.\n2026-11-15 audit: J11 discipline publishable and unchanged; J12 upcoming, referee 6/33 reviewed, Elimbi technical conflict downgraded confirmed to disputed, Froholdt/Pablo Rosario/Pavlidis disputed; referee publication gate still BLOCKED.\n2026-11-22: J12 has not started (begins 27 Nov); J11 discipline remains latest publishable unchanged. Retrospectively completed J1 referee analyses FC Porto-Alverca, Benfica-Académico and Estrela-Sporting from two independent named editorial families per match, with full incident-level provenance. Newly confirmed Estrela-Sporting 26m missed yellow; disputes Estrela-Sporting 52m red severity/71m goal and Porto-Alverca 5m VAR penalty. J11 Estrela-Benfica 6m and 90+2m single-family candidates; other 35m dispute persists. Referee J11 gate remains hard-blocked.\n2026-11-29: J2 Rio Ave–Porto and Sporting–Vitória reviewed (A BOLA/Renascença, plus attributed Record/O JOGO). J12 live watch not yet full-time verified. 2 additional internal confirmed decisions; public gate remains blocked.",
   "matches": [
     {
       "match_id": "2026-09-09-moreirense-benfica",
@@ -1372,6 +1372,121 @@
         "FPF / VAR official"
       ],
       "notes": "2026-11-22 full retrospective Pedro Henriques plus independent Tiago Rocha Renascença for disciplinary, technical, principal penalty/VAR incidents. No confirmed missed sanction / capital refereeing error across cited material. A BOLA notes potentially insufficient added time 90m, not converted to a confirmed error because no independent adjudication. This is an evidence-reviewed match, not zero inferred from lack of reporting."
+    },
+    {
+      "match_id": "2026-08-15-rio-ave-fc-porto",
+      "played_at": "2026-08-15",
+      "competition_round": 2,
+      "comparison_game_number": 2,
+      "tracked_club": "FC Porto",
+      "opponent": "Rio Ave FC",
+      "status": "completed",
+      "review_status": "complete",
+      "reviewed_sources": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-a-arbitragem-do-rio-ave-fc-porto-2026081510222801286",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "reviewer": "Tiago Rocha",
+          "url": "https://rr.pt/bola-branca/noticia/amp/futebol-nacional/2026/08/15/nota-3-para-miguel-fonseca-noite-tranquila/481973/",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Verdade Desportiva / O JOGO print attributions",
+          "reviewer": "Jorge Coroado, José Leirós, Fortunato Azevedo",
+          "url": "https://verdadedesportiva.pt/jogos/05e76a91-6c77-43a0-98cf-43927c2e7d40",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "JORNADA.pt",
+          "reviewer": "Silvestre Chícharo",
+          "url": "https://www.ajornada.pt/noticias/var-acerta-no-golo-anulado-penaltis-nao-se-confirmam-e-descontos-ficam-curtos",
+          "usable_for_confirmation": false
+        },
+        {
+          "source_family": "VSPORTS",
+          "reviewer": null,
+          "url": "https://cdnacional.vsports.pt/vod/128753/m/30363/vsports/6d5c53f8fd1ab964a4f59540ed595cc1",
+          "usable_for_confirmation": false
+        },
+        {
+          "source_family": "CA/FPF appointment via SPORT TV",
+          "reviewer": null,
+          "url": "https://www.sporttv.pt/noticias/759476/ja-sao-conhecidos-os-arbitros-da-2-jornada",
+          "usable_for_confirmation": false
+        }
+      ],
+      "notes": "Named independent full-match accounts explicitly assessed incidents; 11m legal goal, 34m correct VAR offside, 45+1m and 58m no penalty (A BOLA), 80/81m Lomboto no handball (A BOLA/Renascença/O JOGO). 42m missed Gül caution candidate; added-time criticism not counted. No inference from absence. No CA/FPF primary assessment located; Record panel search inconclusive."
+    },
+    {
+      "match_id": "2026-08-14-sporting-vitoria",
+      "played_at": "2026-08-14",
+      "competition_round": 2,
+      "comparison_game_number": 2,
+      "tracked_club": "Sporting CP",
+      "opponent": "Vitória SC",
+      "status": "completed",
+      "review_status": "complete",
+      "reviewed_sources": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-a-arbitragem-do-sporting-v-guimaraes-2026081422281660318",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Iturralde / Record",
+          "reviewer": "Iturralde González",
+          "url": "https://www.record.pt/futebol/arbitragem/detalhe/sem-penaltis-e-cartoes-por-mostrar-em-alvalade-a-analise-de-iturralde-gonzalez",
+          "usable_for_confirmation": true,
+          "evidence_url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "access_note": "Full quotations accessed via attributed aggregator."
+        },
+        {
+          "source_family": "Jorge Coroado / O JOGO",
+          "reviewer": "Jorge Coroado",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "usable_for_confirmation": true,
+          "access_note": "Print attributions via aggregator"
+        },
+        {
+          "source_family": "José Leirós / O JOGO",
+          "reviewer": "José Leirós",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "usable_for_confirmation": true,
+          "access_note": "Print attributions via aggregator"
+        },
+        {
+          "source_family": "Fortunato Azevedo / O JOGO",
+          "reviewer": "Fortunato Azevedo",
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "usable_for_confirmation": true,
+          "access_note": "Print attributions via aggregator"
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "reviewer": "Tiago Antunes",
+          "url": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/08/14/nota-3-para-david-silva-segundo-golo-do-vitoria-e-legal/481896/",
+          "usable_for_confirmation": false
+        },
+        {
+          "source_family": "Verdade Desportiva",
+          "reviewer": null,
+          "url": "https://verdadedesportiva.pt/jogos/d8ce983a-9531-432d-bd48-93077a8ad30c",
+          "usable_for_confirmation": false
+        },
+        {
+          "source_family": "CA/FPF appointment via SPORT TV",
+          "reviewer": null,
+          "url": "https://www.sporttv.pt/noticias/759476/ja-sao-conhecidos-os-arbitros-da-2-jornada",
+          "usable_for_confirmation": false
+        }
+      ],
+      "notes": "14 incidents in attributed evidence plus A BOLA full review. 9,24,26,45+2 goal-line,55,57,63,68,90+1 no error in available reviews; 6 and 45+2 Mukendi candidate, 38 and 78 disputed, 39 and 62 confirmed. 45m added time criticism not counted. Record Marco Ferreira/Jorge Faustino and primary FPF assessment not located; Renascença headline supports 68m legal goal, full audio not transcribed. VSPORTS clip linked at 78m via Verdade Desportiva; no independent video adjudication claimed."
     }
   ]
 }
