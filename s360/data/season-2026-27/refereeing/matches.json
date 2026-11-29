@@ -2,7 +2,7 @@
   "season": "2026-27",
   "note": "Every played tracked match must exist here before a refereeing snapshot can be publishable.",
   "coverage_status": "baseline_backfill_incomplete",
-  "coverage_note": "As of 2026-11-08 all J10 and J11 tracked club matches finished, but expert evidence queue includes 14 earlier backfills and J10/J11 checks. Benfica-Alverca J10 researched with A BOLA/Record/O JOGO/Renascença/VAR and one confirmed missed yellow recorded internally. No referee public snapshot until exhaustive evidence threshold reached.\n2026-11-09: J11 Vitória–Porto extra source review, candidate/under review; full 6/33 complete gate unchanged.\n2026-11-15 audit: J11 discipline publishable and unchanged; J12 upcoming, referee 6/33 reviewed, Elimbi technical conflict downgraded confirmed to disputed, Froholdt/Pablo Rosario/Pavlidis disputed; referee publication gate still BLOCKED.\n2026-11-22: J12 has not started (begins 27 Nov); J11 discipline remains latest publishable unchanged. Retrospectively completed J1 referee analyses FC Porto-Alverca, Benfica-Académico and Estrela-Sporting from two independent named editorial families per match, with full incident-level provenance. Newly confirmed Estrela-Sporting 26m missed yellow; disputes Estrela-Sporting 52m red severity/71m goal and Porto-Alverca 5m VAR penalty. J11 Estrela-Benfica 6m and 90+2m single-family candidates; other 35m dispute persists. Referee J11 gate remains hard-blocked.\n2026-11-29: J2 Rio Ave–Porto and Sporting–Vitória reviewed (A BOLA/Renascença, plus attributed Record/O JOGO). J12 live watch not yet full-time verified. 2 additional internal confirmed decisions; public gate remains blocked.",
+  "coverage_note": "As of 2026-11-08 all J10 and J11 tracked club matches finished, but expert evidence queue includes 14 earlier backfills and J10/J11 checks. Benfica-Alverca J10 researched with A BOLA/Record/O JOGO/Renascença/VAR and one confirmed missed yellow recorded internally. No referee public snapshot until exhaustive evidence threshold reached.\n2026-11-09: J11 Vitória–Porto extra source review, candidate/under review; full 6/33 complete gate unchanged.\n2026-11-15 audit: J11 discipline publishable and unchanged; J12 upcoming, referee 6/33 reviewed, Elimbi technical conflict downgraded confirmed to disputed, Froholdt/Pablo Rosario/Pavlidis disputed; referee publication gate still BLOCKED.\n2026-11-22: J12 has not started (begins 27 Nov); J11 discipline remains latest publishable unchanged. Retrospectively completed J1 referee analyses FC Porto-Alverca, Benfica-Académico and Estrela-Sporting from two independent named editorial families per match, with full incident-level provenance. Newly confirmed Estrela-Sporting 26m missed yellow; disputes Estrela-Sporting 52m red severity/71m goal and Porto-Alverca 5m VAR penalty. J11 Estrela-Benfica 6m and 90+2m single-family candidates; other 35m dispute persists. Referee J11 gate remains hard-blocked.\n2026-11-29: J2 Rio Ave–Porto and Sporting–Vitória reviewed (A BOLA/Renascença, plus attributed Record/O JOGO). J12 live watch not yet full-time verified. 2 additional internal confirmed decisions; public gate remains blocked.\n2026-11-29 follow-up: Casa Pia–Benfica J2 and Rio Ave–Sporting J4 independently reviewed; explicit Gabi Pereira and Luis Suárez dissent retained disputed. Porto–Sporting J12 now completed with 2 perspectives pending; 13 complete of 35 played overall, 22 pending; J11 13/33.",
   "matches": [
     {
       "match_id": "2026-09-09-moreirense-benfica",
@@ -1487,6 +1487,191 @@
         }
       ],
       "notes": "14 incidents in attributed evidence plus A BOLA full review. 9,24,26,45+2 goal-line,55,57,63,68,90+1 no error in available reviews; 6 and 45+2 Mukendi candidate, 38 and 78 disputed, 39 and 62 confirmed. 45m added time criticism not counted. Record Marco Ferreira/Jorge Faustino and primary FPF assessment not located; Renascença headline supports 68m legal goal, full audio not transcribed. VSPORTS clip linked at 78m via Verdade Desportiva; no independent video adjudication claimed."
+    },
+    {
+      "match_id": "2026-08-17-casa-pia-benfica",
+      "played_at": "2026-08-17",
+      "competition_round": 2,
+      "comparison_game_number": 2,
+      "tracked_club": "SL Benfica",
+      "opponent": "Casa Pia AC",
+      "status": "completed",
+      "review_status": "complete",
+      "reviewed_sources": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/pedro-henriques-analisa-arbitragem-positiva-mas-com-falhas-no-casa-pia-benfica-2026081722534980070",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "reviewer": "José Leirós",
+          "url": "https://rr.pt/bola-branca/noticia/amp/futebol-nacional/2026/08/17/nota-4-para-joao-pinheiro-boa-arbitragem/482148/",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Jorge Coroado / O JOGO",
+          "reviewer": "Jorge Coroado",
+          "url": "https://verdadedesportiva.pt/jogos/bb15c166-c8c3-4154-891a-c0a978314f0d",
+          "usable_for_confirmation": true,
+          "original_url": "https://www.ojogo.pt/futebol/artigo/tribunal-o-jogo-ha-penalti-por-sancionar-de-ofori-sobre-bah-no-casa-pia-benfica/18117246",
+          "access_note": "Attributed print; original 403."
+        },
+        {
+          "source_family": "José Leirós / O JOGO",
+          "reviewer": "José Leirós",
+          "url": "https://verdadedesportiva.pt/jogos/bb15c166-c8c3-4154-891a-c0a978314f0d",
+          "usable_for_confirmation": true,
+          "original_url": "https://www.ojogo.pt/futebol/artigo/tribunal-o-jogo-ha-penalti-por-sancionar-de-ofori-sobre-bah-no-casa-pia-benfica/18117246",
+          "access_note": "Attributed print; original 403."
+        },
+        {
+          "source_family": "Fortunato Azevedo / O JOGO",
+          "reviewer": "Fortunato Azevedo",
+          "url": "https://verdadedesportiva.pt/jogos/bb15c166-c8c3-4154-891a-c0a978314f0d",
+          "usable_for_confirmation": true,
+          "original_url": "https://www.ojogo.pt/futebol/artigo/tribunal-o-jogo-ha-penalti-por-sancionar-de-ofori-sobre-bah-no-casa-pia-benfica/18117246",
+          "access_note": "Attributed print; original 403."
+        },
+        {
+          "source_family": "Iturralde / Record",
+          "reviewer": "Iturralde González",
+          "url": "https://www.record.pt/futebol/arbitragem/detalhe/sem-penaltis-e-cartoes-por-mostrar-em-alvalade-a-analise-de-iturralde-gonzalez",
+          "usable_for_confirmation": true,
+          "evidence_url": "https://verdadedesportiva.pt/jogos/bb15c166-c8c3-4154-891a-c0a978314f0d",
+          "access_note": "Attributed quotation."
+        },
+        {
+          "source_family": "Verdade Desportiva / linked VSPORTS",
+          "reviewer": null,
+          "url": "https://verdadedesportiva.pt/jogos/bb15c166-c8c3-4154-891a-c0a978314f0d",
+          "usable_for_confirmation": false
+        }
+      ],
+      "notes": "11 incidents in attributed review plus A BOLA extra fouls. 11,14,42/45,47,62,65,68,79,90+2 no error in reviewed decisions. Gabi 23/24 disputed, 44/78/87 candidates; both named full-match reviews explicitly support correct Khaly dismissal by second yellow. Stoppage-time criticism not counted. Marco Ferreira/Jorge Faustino and primary official technical assessment not located."
+    },
+    {
+      "match_id": "2026-08-28-rio-ave-sporting",
+      "played_at": "2026-08-28",
+      "competition_round": 4,
+      "comparison_game_number": 4,
+      "tracked_club": "Sporting CP",
+      "opponent": "Rio Ave FC",
+      "status": "completed",
+      "review_status": "complete",
+      "reviewed_sources": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-a-arbitragem-do-rio-ave-sporting-2026082815263238088",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Marco Ferreira / Record",
+          "reviewer": "Marco Ferreira",
+          "url": "https://www.record.pt/jogos-em-direto/detalhe/169798/rio-ave-vs-sporting/posjogo/casosdearbitragem",
+          "usable_for_confirmation": true,
+          "evidence_url": "https://verdadedesportiva.pt/jogos/932bb22d-81dc-48a6-ba65-635b260b050f",
+          "access_note": "Premium original metadata; full attributed incident quotations."
+        },
+        {
+          "source_family": "Jorge Faustino / Record",
+          "reviewer": "Jorge Faustino",
+          "url": "https://www.record.pt/jogos-em-direto/detalhe/169798/rio-ave-vs-sporting/posjogo/casosdearbitragem",
+          "usable_for_confirmation": true,
+          "evidence_url": "https://verdadedesportiva.pt/jogos/932bb22d-81dc-48a6-ba65-635b260b050f",
+          "access_note": "Premium original metadata; full attributed incident quotations."
+        },
+        {
+          "source_family": "O JOGO print / attributed panel",
+          "reviewer": "Jorge Coroado, José Leirós, Fortunato Azevedo",
+          "url": "https://verdadedesportiva.pt/jogos/932bb22d-81dc-48a6-ba65-635b260b050f",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "reviewer": null,
+          "url": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/08/28/nota-4-para-bruno-costa-boa-arbitragem/483448/",
+          "usable_for_confirmation": false,
+          "access_note": "Search snippet only; full page 403."
+        },
+        {
+          "source_family": "Verdade Desportiva / linked VSPORTS",
+          "reviewer": null,
+          "url": "https://verdadedesportiva.pt/jogos/932bb22d-81dc-48a6-ba65-635b260b050f",
+          "usable_for_confirmation": false
+        }
+      ],
+      "notes": "9 attributed incidents plus A BOLA first goal and added time. 5,10,19,22,51,60,62,69 no error in available reviews, 15 disputed, 33 candidate. No primary technical assessment or Iturralde incident verdict located."
+    },
+    {
+      "match_id": "2026-11-29-fc-porto-sporting",
+      "played_at": "2026-11-29",
+      "competition_round": 12,
+      "comparison_game_number": 12,
+      "tracked_club": "FC Porto",
+      "opponent": "Sporting CP",
+      "status": "completed",
+      "review_status": "pending_evidence_review",
+      "referee": "João Pinheiro",
+      "var": "Tiago Martins",
+      "result": "FC Porto 2-0 Sporting CP",
+      "reviewed_sources": [
+        {
+          "source_family": "Record match result",
+          "reviewer": null,
+          "url": "https://www.record.pt/jogos-em-direto/169866/fc-porto-vs-sporting",
+          "usable_for_confirmation": false
+        },
+        {
+          "source_family": "Infocul match report",
+          "reviewer": null,
+          "url": "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/",
+          "usable_for_confirmation": false
+        },
+        {
+          "source_family": "zerozero live partial",
+          "reviewer": null,
+          "url": "https://zerozero.gr/live-ao-minuto/2026-11-29-fc-porto-sporting/12278133",
+          "usable_for_confirmation": false
+        }
+      ],
+      "notes": "Final result verified; no named incident-level post-match adjudication available at check. No zero-error inference. 30m and 90+4m Sporting penalty appeals are unadjudicated watch candidates."
+    },
+    {
+      "match_id": "2026-11-29-fc-porto-sporting-sporting-perspective",
+      "played_at": "2026-11-29",
+      "competition_round": 12,
+      "comparison_game_number": 12,
+      "tracked_club": "Sporting CP",
+      "opponent": "FC Porto",
+      "status": "completed",
+      "review_status": "pending_evidence_review",
+      "referee": "João Pinheiro",
+      "var": "Tiago Martins",
+      "result": "FC Porto 2-0 Sporting CP",
+      "reviewed_sources": [
+        {
+          "source_family": "Record match result",
+          "reviewer": null,
+          "url": "https://www.record.pt/jogos-em-direto/169866/fc-porto-vs-sporting",
+          "usable_for_confirmation": false
+        },
+        {
+          "source_family": "Infocul match report",
+          "reviewer": null,
+          "url": "https://infocul.pt/fc-porto-vence-sporting-por-2-0-e-deixa-paulo-fonseca-a-12-pontos-da-lideranca/",
+          "usable_for_confirmation": false
+        },
+        {
+          "source_family": "zerozero live partial",
+          "reviewer": null,
+          "url": "https://zerozero.gr/live-ao-minuto/2026-11-29-fc-porto-sporting/12278133",
+          "usable_for_confirmation": false
+        }
+      ],
+      "notes": "Final result verified; no named incident-level post-match adjudication available at check. No zero-error inference. 30m and 90+4m Sporting penalty appeals are unadjudicated watch candidates."
     }
   ]
 }
