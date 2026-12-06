@@ -1,0 +1,60 @@
+{
+  "season": "2026-27",
+  "comparison_game_number": 13,
+  "as_of": "2026-12-06",
+  "publishable": true,
+  "blocking_reasons": [],
+  "clubs": {
+    "FC Porto": {
+      "games": 13,
+      "team": {
+        "fouls": 185,
+        "player_yellows": 19,
+        "player_dismissals": 0,
+        "avg_fouls": 14.2,
+        "fouls_per_yellow": 9.7
+      },
+      "opponents": {
+        "fouls": 148,
+        "player_yellows": 23,
+        "player_dismissals": 3,
+        "avg_fouls": 11.4,
+        "fouls_per_yellow": 6.4
+      }
+    },
+    "SL Benfica": {
+      "games": 13,
+      "team": {
+        "fouls": 151,
+        "player_yellows": 25,
+        "player_dismissals": 2,
+        "avg_fouls": 11.6,
+        "fouls_per_yellow": 6
+      },
+      "opponents": {
+        "fouls": 204,
+        "player_yellows": 40,
+        "player_dismissals": 2,
+        "avg_fouls": 15.7,
+        "fouls_per_yellow": 5.1
+      }
+    },
+    "Sporting CP": {
+      "games": 13,
+      "team": {
+        "fouls": 152,
+        "player_yellows": 25,
+        "player_dismissals": 2,
+        "avg_fouls": 11.7,
+        "fouls_per_yellow": 6.1
+      },
+      "opponents": {
+        "fouls": 166,
+        "player_yellows": 33,
+        "player_dismissals": 1,
+        "avg_fouls": 12.8,
+        "fouls_per_yellow": 5
+      }
+    }
+  }
+}
