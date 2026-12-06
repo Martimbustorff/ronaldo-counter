@@ -2093,6 +2093,350 @@
         }
       ],
       "notes": "SL Benfica win 3-2 away at CF Estrela, 8 Nov 2026 J11; FT fouls Estrela 15 / Benfica 12 independently corroborated by FootyPulse and worldfootball. Player yellows Estrela 2 (Zvonarek 51; Alisson Souza/Alisson Jesus 89), Benfica 0 confirmed by FootyPulse and FotMob event timeline. Coach/staff yellows Estrela Pepa 53, Benfica Marco Silva 50/51 are retained separately, excluded from player totals. worldfootball prints 3-1 aggregate cautions INCLUDING the 2 staff yellows: no genuine disagreement about shown player yellows once attribution is resolved. No player dismissals. Initial pending event wrongly assigned Alisson to Benfica; fixed using current team lineup/event sources. No missed hypothetical yellow cards imported from refereeing analysis."
+    },
+    {
+      "match_id": "2026-12-04-sporting-maritimo",
+      "comparison_game_number": 13,
+      "played_at": "2026-12-04",
+      "competition_round": 13,
+      "tracked_club": "Sporting CP",
+      "opponent": "Marítimo M.",
+      "status": "completed",
+      "verification_status": "provisional",
+      "resolved": {
+        "tracked_fouls": 8,
+        "opponent_fouls": 15
+      },
+      "cards": [
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "Gonçalo Inácio",
+          "minute": "44",
+          "card": "yellow"
+        },
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "Eduardo Quaresma",
+          "minute": "45+5",
+          "card": "red"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Martín Tejón",
+          "minute": "46",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Rodrigo Andrade",
+          "minute": "62",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Gábor Szalai",
+          "minute": "70",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Samuel Bamba",
+          "minute": "73",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Vladan Danilović",
+          "minute": "78",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Igor Julião",
+          "minute": "81",
+          "card": "yellow"
+        }
+      ],
+      "sources": [
+        {
+          "id": "quemjoga-sporting-maritimo-j13",
+          "independence_group": "QuemJoga",
+          "url": "https://quemjoga.pt/jogo/sporting-maritimo-2026-12-04",
+          "claims": {
+            "tracked_player_yellows": 1,
+            "tracked_player_dismissals": 1,
+            "opponent_player_yellows": 6,
+            "opponent_player_dismissals": 0
+          },
+          "note": "Match timeline confirms seven player yellows plus Quaresma direct red; match fouls 8-15, only one located source for fouls."
+        },
+        {
+          "id": "scoretable-sporting-maritimo-j13",
+          "independence_group": "ScoreTable",
+          "url": "https://www.scoretable.live/pt/futebol/partida/1575562-sporting-cp-x-maritimo",
+          "claims": {
+            "tracked_player_yellows": 1,
+            "tracked_player_dismissals": 1,
+            "opponent_player_yellows": 6,
+            "opponent_player_dismissals": 0
+          },
+          "note": "Independent event timeline confirms Inácio yellow, Quaresma red and six Marítimo player yellows."
+        },
+        {
+          "id": "vsports-sporting-maritimo-j13",
+          "independence_group": "VSPORTS",
+          "url": "https://vsports.pt/liga/jogo/i-liga/sporting-cp-maritimo-m/30467",
+          "claims": {},
+          "note": "Official match video/event evidence confirms Eduardo Quaresma dismissal at 45+5."
+        }
+      ],
+      "conflicts": [],
+      "notes": "Provisional only: fouls currently have one source group, so not verified/publishable. Pedro Henriques/A BOLA independently identifies a missed yellow for Rodrigo Andrade at 11m and a possible red for Sergi Altimira at 15m; these are refereeing candidates, not additional shown-card events. VSPORTS confirms Quaresma red."
+    },
+    {
+      "match_id": "2026-12-05-nacional-benfica",
+      "comparison_game_number": 13,
+      "played_at": "2026-12-05",
+      "competition_round": 13,
+      "tracked_club": "SL Benfica",
+      "opponent": "CD Nacional",
+      "status": "completed",
+      "verification_status": "provisional",
+      "resolved": {
+        "tracked_fouls": 9,
+        "opponent_fouls": 12
+      },
+      "cards": [
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "João Palhinha",
+          "minute": "45",
+          "card": "yellow"
+        },
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "Tomás Araújo",
+          "minute": "50",
+          "card": "yellow"
+        },
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "Manu Silva",
+          "minute": "73",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Matheus Dias",
+          "minute": "34",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Deivison",
+          "minute": "69",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Njoya Abdel",
+          "minute": "75",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Igor Liziero",
+          "minute": "90+3",
+          "card": "yellow"
+        },
+        {
+          "side": "tracked",
+          "subject_type": "staff",
+          "subject": "Marco Silva (treinador)",
+          "minute": "52",
+          "card": "yellow"
+        }
+      ],
+      "sources": [
+        {
+          "id": "slbenfica-nacional-j13",
+          "independence_group": "SL Benfica match centre",
+          "url": "https://www.slbenfica.pt/pt-pt/futebol/match-center/nacional-benfica-5-dezembro-2026",
+          "claims": {
+            "tracked_player_yellows": 3,
+            "tracked_player_dismissals": 0,
+            "opponent_player_yellows": 4,
+            "opponent_player_dismissals": 0
+          },
+          "note": "Official club match centre lists seven player yellows: Palhinha, Tomás Araújo, Manu; Matheus Dias, Deivison, Njoya Abdel and Liziero. Does not list staff cautions."
+        },
+        {
+          "id": "zerozero-nacional-benfica-j13",
+          "independence_group": "zerozero",
+          "url": "https://www.zerozero.pt/live-ao-minuto/2026-12-05-nacional-benfica/12278257?all_comments=1&redirm=1",
+          "claims": {
+            "tracked_player_yellows": 3,
+            "tracked_player_dismissals": 0,
+            "opponent_player_yellows": 4,
+            "opponent_player_dismissals": 0
+          },
+          "note": "Independent timeline corroborates seven player yellows and separately reports Marco Silva staff yellow at 51m; fouls 12-9."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "staff_card_minute",
+          "status": "resolved",
+          "observed_values": [
+            "zerozero: Marco Silva 51m",
+            "Pedro Henriques/A BOLA: Marco Silva 52m"
+          ],
+          "chosen_value": "Marco Silva staff yellow, 52m",
+          "resolution_note": "Classified as staff, not player. A BOLA post-match specialist report identifies the booking at 52m; retain minute 52 as preferred narrative timing. Does not affect player totals."
+        }
+      ],
+      "notes": "Provisional: foul totals 9-12 have only one located source group. Official Benfica match centre and zerozero agree player cards 3-4. Marco Silva's 51/52m booking is a staff card and excluded from public player totals."
+    },
+    {
+      "match_id": "2026-12-05-santa-clara-fc-porto",
+      "comparison_game_number": 13,
+      "played_at": "2026-12-05",
+      "competition_round": 13,
+      "tracked_club": "FC Porto",
+      "opponent": "CD Santa Clara",
+      "status": "completed",
+      "verification_status": "provisional",
+      "resolved": {
+        "tracked_fouls": 17,
+        "opponent_fouls": 15
+      },
+      "cards": [
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "Gabri Veiga",
+          "minute": "60",
+          "card": "yellow"
+        },
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "Victor Froholdt",
+          "minute": "88",
+          "card": "yellow"
+        },
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "Borja Sainz",
+          "minute": "90+7",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Vinícius Lopes",
+          "minute": "37",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "João Vasconcelos",
+          "minute": "82",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Djé Tavares",
+          "minute": "90+6",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Pedro Ferreira",
+          "minute": "90+10",
+          "card": "yellow"
+        }
+      ],
+      "sources": [
+        {
+          "id": "quemjoga-santa-clara-porto-j13",
+          "independence_group": "QuemJoga",
+          "url": "https://quemjoga.pt/jogo/santa-clara-fc-porto-2026-12-05",
+          "claims": {
+            "tracked_player_yellows": 3,
+            "tracked_player_dismissals": 0,
+            "opponent_player_yellows": 4,
+            "opponent_player_dismissals": 0
+          },
+          "note": "Timeline confirms six named cautions plus Pedro Ferreira 90+10; foul count 15-17; page aggregate card summary undercounts event list."
+        },
+        {
+          "id": "cardstats-santa-clara-porto-j13",
+          "independence_group": "CardStats",
+          "url": "https://cardstats.io/match/19736742-santa-clara-vs-porto-05-12-26",
+          "claims": {
+            "tracked_player_yellows": 3,
+            "tracked_player_dismissals": 0,
+            "opponent_player_yellows": 4,
+            "opponent_player_dismissals": 0
+          },
+          "note": "Lists seven total player cautions, but indexed timeline omits Pedro Ferreira in visible excerpt; source not treated as conclusive for every event."
+        },
+        {
+          "id": "abola-santa-clara-porto-j13",
+          "independence_group": "A BOLA",
+          "url": "https://www.abola.pt/futebol/jogo/santa-clara-fc-porto-11216360/liveblog",
+          "claims": {
+            "tracked_player_yellows": 3,
+            "tracked_player_dismissals": 0,
+            "opponent_player_yellows": 4,
+            "opponent_player_dismissals": 0
+          },
+          "note": "Live report confirms Vinícius, Veiga, Vasconcelos, Froholdt, Djé, Sainz and Pedro Ferreira; also describes additional bench/player cautions during 90+6 confusion."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "late_bench_cautions",
+          "status": "unresolved",
+          "observed_values": [
+            "A BOLA reports Sorriso and two Porto bench members cautioned during 90+6 confusion",
+            "QuemJoga and CardStats public player event lists omit Sorriso and bench cautions"
+          ],
+          "chosen_value": "Not included in player-card totals pending match-sheet corroboration",
+          "resolution_note": "Do not infer staff/player classification for bench cautions from prose alone. Preserve as unresolved source conflict; requires official match sheet or independent event feed."
+        },
+        {
+          "field": "borja_sainz_minute",
+          "status": "unresolved",
+          "observed_values": [
+            "A BOLA live report: 90+6",
+            "QuemJoga: 90+7"
+          ],
+          "chosen_value": "Pending official match-sheet check",
+          "resolution_note": "Minute discrepancy does not change player-yellow totals but remains documented."
+        }
+      ],
+      "notes": "Provisional: foul totals have one source group. Player card event count is 3 Porto and 4 Santa Clara from the match timeline; late 90+6 bench-card account and Borja minute conflict remain unresolved. No player dismissals reported."
     }
   ]
 }
