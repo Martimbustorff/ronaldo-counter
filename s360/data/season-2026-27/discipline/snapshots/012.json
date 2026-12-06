@@ -1,64 +1,60 @@
 {
   "season": "2026-27",
   "comparison_game_number": 12,
-  "as_of": "2026-11-29",
-  "publishable": false,
-  "blocking_reasons": [
-    "FC Porto–Sporting: final score verified; full-time fouls and complete player-card events still pending independent verification",
-    "SL Benfica–FC Famalicão: scheduled 2026-11-30 20:15, not played"
-  ],
+  "as_of": "2026-11-30",
+  "publishable": true,
+  "blocking_reasons": [],
   "clubs": {
     "FC Porto": {
-      "games": 11,
+      "games": 12,
       "team": {
-        "fouls": 152,
-        "player_yellows": 14,
+        "fouls": 168,
+        "player_yellows": 16,
         "player_dismissals": 0,
-        "avg_fouls": 13.8,
-        "fouls_per_yellow": 10.9
+        "avg_fouls": 14,
+        "fouls_per_yellow": 10.5
       },
       "opponents": {
-        "fouls": 121,
-        "player_yellows": 18,
+        "fouls": 133,
+        "player_yellows": 19,
         "player_dismissals": 3,
-        "avg_fouls": 11,
-        "fouls_per_yellow": 6.7
+        "avg_fouls": 11.1,
+        "fouls_per_yellow": 7
       }
     },
     "SL Benfica": {
-      "games": 11,
+      "games": 12,
       "team": {
-        "fouls": 133,
+        "fouls": 142,
         "player_yellows": 22,
         "player_dismissals": 2,
-        "avg_fouls": 12.1,
-        "fouls_per_yellow": 6
+        "avg_fouls": 11.8,
+        "fouls_per_yellow": 6.5
       },
       "opponents": {
-        "fouls": 180,
-        "player_yellows": 34,
+        "fouls": 192,
+        "player_yellows": 36,
         "player_dismissals": 2,
-        "avg_fouls": 16.4,
+        "avg_fouls": 16,
         "fouls_per_yellow": 5.3
       }
     },
     "Sporting CP": {
-      "games": 11,
+      "games": 12,
       "team": {
-        "fouls": 132,
-        "player_yellows": 23,
+        "fouls": 144,
+        "player_yellows": 24,
         "player_dismissals": 1,
         "avg_fouls": 12,
-        "fouls_per_yellow": 5.7
+        "fouls_per_yellow": 6
       },
       "opponents": {
-        "fouls": 135,
-        "player_yellows": 25,
+        "fouls": 151,
+        "player_yellows": 27,
         "player_dismissals": 1,
-        "avg_fouls": 12.3,
-        "fouls_per_yellow": 5.4
+        "avg_fouls": 12.6,
+        "fouls_per_yellow": 5.6
       }
     }
-  },
-  "note": "Club metrics are verified through 11 matches only; never publish as J12."
+  }
 }
