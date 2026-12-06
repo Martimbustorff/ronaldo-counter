@@ -2,7 +2,7 @@
   "season": "2026-27",
   "note": "Every played tracked match must exist here before a refereeing snapshot can be publishable.",
   "coverage_status": "baseline_backfill_incomplete",
-  "coverage_note": "As of 2026-11-08 all J10 and J11 tracked club matches finished, but expert evidence queue includes 14 earlier backfills and J10/J11 checks. Benfica-Alverca J10 researched with A BOLA/Record/O JOGO/Renascença/VAR and one confirmed missed yellow recorded internally. No referee public snapshot until exhaustive evidence threshold reached.\n2026-11-09: J11 Vitória–Porto extra source review, candidate/under review; full 6/33 complete gate unchanged.\n2026-11-15 audit: J11 discipline publishable and unchanged; J12 upcoming, referee 6/33 reviewed, Elimbi technical conflict downgraded confirmed to disputed, Froholdt/Pablo Rosario/Pavlidis disputed; referee publication gate still BLOCKED.\n2026-11-22: J12 has not started (begins 27 Nov); J11 discipline remains latest publishable unchanged. Retrospectively completed J1 referee analyses FC Porto-Alverca, Benfica-Académico and Estrela-Sporting from two independent named editorial families per match, with full incident-level provenance. Newly confirmed Estrela-Sporting 26m missed yellow; disputes Estrela-Sporting 52m red severity/71m goal and Porto-Alverca 5m VAR penalty. J11 Estrela-Benfica 6m and 90+2m single-family candidates; other 35m dispute persists. Referee J11 gate remains hard-blocked.\n2026-11-29: J2 Rio Ave–Porto and Sporting–Vitória reviewed (A BOLA/Renascença, plus attributed Record/O JOGO). J12 live watch not yet full-time verified. 2 additional internal confirmed decisions; public gate remains blocked.\n2026-11-29 follow-up: Casa Pia–Benfica J2 and Rio Ave–Sporting J4 independently reviewed; explicit Gabi Pereira and Luis Suárez dissent retained disputed. Porto–Sporting J12 now completed with 2 perspectives pending; 13 complete of 35 played overall, 22 pending; J11 13/33.",
+  "coverage_note": "As of 2026-11-08 all J10 and J11 tracked club matches finished, but expert evidence queue includes 14 earlier backfills and J10/J11 checks. Benfica-Alverca J10 researched with A BOLA/Record/O JOGO/Renascença/VAR and one confirmed missed yellow recorded internally. No referee public snapshot until exhaustive evidence threshold reached.\n2026-11-09: J11 Vitória–Porto extra source review, candidate/under review; full 6/33 complete gate unchanged.\n2026-11-15 audit: J11 discipline publishable and unchanged; J12 upcoming, referee 6/33 reviewed, Elimbi technical conflict downgraded confirmed to disputed, Froholdt/Pablo Rosario/Pavlidis disputed; referee publication gate still BLOCKED.\n2026-11-22: J12 has not started (begins 27 Nov); J11 discipline remains latest publishable unchanged. Retrospectively completed J1 referee analyses FC Porto-Alverca, Benfica-Académico and Estrela-Sporting from two independent named editorial families per match, with full incident-level provenance. Newly confirmed Estrela-Sporting 26m missed yellow; disputes Estrela-Sporting 52m red severity/71m goal and Porto-Alverca 5m VAR penalty. J11 Estrela-Benfica 6m and 90+2m single-family candidates; other 35m dispute persists. Referee J11 gate remains hard-blocked.\n2026-11-29: J2 Rio Ave–Porto and Sporting–Vitória reviewed (A BOLA/Renascença, plus attributed Record/O JOGO). J12 live watch not yet full-time verified. 2 additional internal confirmed decisions; public gate remains blocked.\n2026-11-29 follow-up: Casa Pia–Benfica J2 and Rio Ave–Sporting J4 independently reviewed; explicit Gabi Pereira and Luis Suárez dissent retained disputed. Porto–Sporting J12 now completed with 2 perspectives pending; 13 complete of 35 played overall, 22 pending; J11 13/33.\\n2026-12-06: Added J13 tracked matches for Sporting-Marítimo, Nacional-Benfica and Santa Clara-FC Porto to pending review. Each has Pedro Henriques/A BOLA plus Verdade Desportiva and match evidence; none meets the full two-independent-named-editorial-family review threshold. Material disagreement: A BOLA calls Deivison 69m yellow incorrect in Nacional-Benfica while Verdade Desportiva classifies it no error (2/2). Santa Clara-FC Porto 45+3 missed yellow and 58m possible penalty remain divided opinions. No referee snapshot publishable; no missing-analysis zero inference.",
   "matches": [
     {
       "match_id": "2026-09-09-moreirense-benfica",
@@ -1672,6 +1672,108 @@
         }
       ],
       "notes": "Final result verified; no named incident-level post-match adjudication available at check. No zero-error inference. 30m and 90+4m Sporting penalty appeals are unadjudicated watch candidates."
+    },
+    {
+      "match_id": "2026-12-04-sporting-maritimo",
+      "played_at": "2026-12-04",
+      "competition_round": 13,
+      "comparison_game_number": 13,
+      "tracked_club": "Sporting CP",
+      "opponent": "Marítimo M.",
+      "status": "completed",
+      "result": "Sporting CP 3-2 Marítimo",
+      "referee": "Luís Godinho",
+      "review_status": "awaiting_full_expert_review",
+      "reviewed_sources": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-ao-sporting-maritimo-expulsao-perdoada-entre-varias-boas-decisoes-2026120500331723279",
+          "reviewer": "Pedro Henriques",
+          "coverage": "incident-level analysis; missed yellow at 11m, potential DOGSO red at 15m, penalty and dismissal assessments",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Verdade Desportiva",
+          "url": "https://verdadedesportiva.pt/clubes/sporting-cp?sep=jornadas",
+          "coverage": "J13 incidents; 11m missed yellow single evaluation; other incidents include consensus/disputed states",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "VSPORTS",
+          "url": "https://vsports.pt/liga/jogo/i-liga/sporting-cp-maritimo-m/30467",
+          "coverage": "official match event/video evidence",
+          "usable_for_confirmation": false
+        }
+      ],
+      "notes": "Not complete: only one named expert editorial source located so far; Verdade Desportiva incident page aggregates evaluations but does not yet supply a second independent named editorial family for every candidate. 11m missed yellow and 15m possible red remain candidates, excluded from public totals."
+    },
+    {
+      "match_id": "2026-12-05-nacional-benfica",
+      "played_at": "2026-12-05",
+      "competition_round": 13,
+      "comparison_game_number": 13,
+      "tracked_club": "SL Benfica",
+      "opponent": "CD Nacional",
+      "status": "completed",
+      "result": "CD Nacional 0-4 SL Benfica",
+      "referee": "Fábio Veríssimo",
+      "review_status": "awaiting_full_expert_review",
+      "reviewed_sources": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "url": "https://www.abola.pt/noticias/golos-na-choupana-foram-todos-legais-a-analise-de-pedro-henriques-ao-nacional-benfica-2026120519521254204",
+          "reviewer": "Pedro Henriques",
+          "coverage": "incident-level analysis; goals, offsides, cautions and staff caution",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Verdade Desportiva",
+          "url": "https://verdadedesportiva.pt/lances?soComLances=1",
+          "coverage": "J13 incident register; seven incidents marked no error, most consensus 2/2",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "SL Benfica match centre",
+          "url": "https://www.slbenfica.pt/pt-pt/futebol/match-center/nacional-benfica-5-dezembro-2026",
+          "coverage": "official match chronology and player card evidence",
+          "usable_for_confirmation": false
+        }
+      ],
+      "notes": "Not complete: one named expert editorial family only. A BOLA flags Deivison's 69m yellow as incorrect; Verdade Desportiva labels the incident no error with 2/2 evaluations. This is a material disagreement and remains disputed/candidate pending named-source reconciliation. No public error total update."
+    },
+    {
+      "match_id": "2026-12-05-santa-clara-fc-porto",
+      "played_at": "2026-12-05",
+      "competition_round": 13,
+      "comparison_game_number": 13,
+      "tracked_club": "FC Porto",
+      "opponent": "CD Santa Clara",
+      "status": "completed",
+      "result": "CD Santa Clara 2-2 FC Porto",
+      "referee": "António Nobre",
+      "review_status": "awaiting_full_expert_review",
+      "reviewed_sources": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "url": "https://www.abola.pt/noticias/penalti-por-assinalar-no-santa-clara-fc-porto-a-analise-de-pedro-henriques-2026120523272340263",
+          "reviewer": "Pedro Henriques",
+          "coverage": "incident-level analysis; 45+3 missed yellow, 58m possible penalty, late cautions",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "Verdade Desportiva",
+          "url": "https://verdadedesportiva.pt/lances?clube=fc-porto&jornada=todas",
+          "coverage": "J13 incidents; 45+3 and 58m divided opinions; other incidents consensus",
+          "usable_for_confirmation": true
+        },
+        {
+          "source_family": "VSPORTS",
+          "url": "https://vsports.pt/",
+          "coverage": "match video evidence; event links pending exact match-level retrieval",
+          "usable_for_confirmation": false
+        }
+      ],
+      "notes": "Not complete: only one named expert editorial family located. 45+3 missed yellow and 58m penalty remain disputed (Verdade Desportiva marks divided opinions); not included in public totals."
     }
   ]
 }
