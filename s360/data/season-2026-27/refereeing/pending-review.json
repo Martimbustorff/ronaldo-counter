@@ -359,6 +359,82 @@
       "var": "Tiago Martins",
       "result": "FC Porto 2-0 Sporting CP",
       "notes": "Final result verified; no named incident-level post-match adjudication available at check. No zero-error inference. 30m and 90+4m Sporting penalty appeals are unadjudicated watch candidates."
+    },
+    {
+      "match_id": "2026-12-12-gil-vicente-sporting",
+      "played_at": "2026-12-12",
+      "comparison_game_number": 14,
+      "competition_round": 14,
+      "tracked_club": "Sporting CP",
+      "opponent": "Gil Vicente FC",
+      "status": "completed",
+      "review_status": "pending_evidence_review",
+      "referee": "Miguel Nogueira",
+      "var": "Manuel Mota",
+      "result": "Gil Vicente FC 0-4 Sporting CP",
+      "evidence_found": [
+        {
+          "source_family": "A BOLA / Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/a-analise-de-pedro-henriques-a-arbitragem-do-gil-vicente-sporting-2026121300510650325",
+          "finding": "Incident-by-incident review: 22' no penalty; 38' Esgaio foul, no card discussion; 45' João Simões yellow correct; 55' penalty correct; 57' goalkeeper save legal; 65' Maxi Araújo yellow correct; 68'/77' goals legal; 90+3' Vagiannidis yellow correct. Referee grade 7. Additional time judged insufficient."
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca / José Leirós",
+          "url": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/12/nota-4-para-miguel-nogueira-decidiu-bem-lances-nas-areas/497311/",
+          "finding": "Grade 4; considers penalty and non-penalty area decisions correct, yellows correctly shown, good VAR support. High-level review, limited incident detail."
+        },
+        {
+          "source_family": "Verdade Desportiva / Record and O JOGO analysts",
+          "url": "https://verdadedesportiva.pt/lances/3802bc25-ed4a-41b8-9617-804572509397",
+          "finding": "42' Espigares foul on Suárez, no card. Coroado says yellow should be shown; Leirós and Fortunato say no card. Disputed 2-1; exclude from public totals."
+        },
+        {
+          "source_family": "Verdade Desportiva / Record and A BOLA",
+          "url": "https://verdadedesportiva.pt/lances/30fecccb-d617-4c4d-9d2d-ae0ca0e01f5f",
+          "finding": "65' Maxi Araújo yellow: Marco Ferreira and Pedro Henriques agree correctly shown (2/2); confirmed no error."
+        },
+        {
+          "source_family": "VSPORTS / Liga Portugal highlights",
+          "url": "https://cdtondela.vsports.pt/vod/135001/m/0/vsports/5738e797bd59ed3f5af04b7d4340b631",
+          "finding": "Official match evidence for goals and VAR checks; not itself an expert referee-error verdict."
+        },
+        {
+          "source_family": "Rádio Observador / Pedro Henriques",
+          "url": "https://observador.pt/programas/sem-falta/gvfc-x-scp-sem-falta-de-andersen-no-segundo-golo/",
+          "finding": "Independent broadcast analysis confirms no foul by Andersen in build-up to second Sporting goal; supports A BOLA review."
+        }
+      ],
+      "decisions": [
+        {
+          "minute": "42",
+          "incident": "Espigares foul on Luis Suárez; no yellow shown",
+          "status": "disputed",
+          "provenance": "Verdade Desportiva: Coroado (O JOGO) says yellow; Leirós and Fortunato (O JOGO) say no card.",
+          "public_count": false
+        },
+        {
+          "minute": "65",
+          "incident": "Maxi Araújo yellow for tactical shirt pull on Murilo",
+          "status": "confirmed_no_error",
+          "provenance": "Pedro Henriques (A BOLA) and Marco Ferreira (Record) agree yellow correct.",
+          "public_count": false
+        },
+        {
+          "minute": "55",
+          "incident": "Penalty awarded against Sporting",
+          "status": "confirmed_no_error",
+          "provenance": "Pedro Henriques (A BOLA) and José Leirós (Renascença) endorse penalty; no contrary named expert found.",
+          "public_count": false
+        },
+        {
+          "minute": "68/77",
+          "incident": "Sporting goals after VAR offside review",
+          "status": "confirmed_no_error",
+          "provenance": "Pedro Henriques (A BOLA), Observador analysis and VSPORTS evidence support onside/legal goals.",
+          "public_count": false
+        }
+      ],
+      "notes": "Partial incident review only. No zero-error inference. The 42' card decision is disputed. Need complete coverage of all relevant incidents and named-source families before match can be marked fully reviewed; candidate/disputed decisions remain excluded from public totals."
     }
   ],
   "already_complete_elsewhere": [
@@ -377,8 +453,8 @@
     "2026-08-28-rio-ave-sporting"
   ],
   "source_for_fixture_backfill": "Primeira Liga 2026/27 results pages cross-checked against club fixture pages where available.",
-  "last_checked_at": "2026-11-29",
-  "last_check_note": "J12 Porto–Sporting completed; two tracked perspectives added pending. Benfica plays 30 Nov. J2 Casa Pia–Benfica and J4 Rio Ave–Sporting reviewed in addition to prior two J2 backfills.",
+  "last_checked_at": "2026-12-13",
+  "last_check_note": "J14 partial review: Sporting match processed from A BOLA, Renascença, Verdade Desportiva/Record/O JOGO, Observador and VSPORTS. One disputed card threshold at 42'; match remains pending full evidence review. J14 is not complete across the tracked clubs because Benfica plays 14 Dec.",
   "next_match_watch": {
     "competition_round": 12,
     "played_at": "2026-11-29",
