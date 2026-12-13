@@ -1,5 +1,117 @@
 {
   "season": "2026-27",
   "note": "Append one tracked-club perspective per league match from comparison game #6 onward. Do not edit baseline totals.",
-  "matches": []
+  "matches": [
+    {
+      "match_id": "2026-12-12-gil-vicente-sporting",
+      "comparison_game_number": 14,
+      "played_at": "2026-12-12",
+      "competition_round": 14,
+      "tracked_club": "Sporting CP",
+      "opponent": "Gil Vicente FC",
+      "status": "completed",
+      "verification_status": "pending_source_conflict",
+      "result": "Gil Vicente FC 0-4 Sporting CP",
+      "referee": "Miguel Nogueira",
+      "var": "Manuel Mota",
+      "resolved": {
+        "tracked_fouls": null,
+        "opponent_fouls": null
+      },
+      "cards": [
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "Ricardo Esgaio",
+          "minute": "38",
+          "card": "yellow"
+        },
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "João Simões",
+          "minute": "45",
+          "card": "yellow"
+        },
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "Maximiliano Araújo",
+          "minute": "65",
+          "card": "yellow"
+        },
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "Georgios Vagiannidis",
+          "minute": "90+2",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Gil Vicente player(s)",
+          "minute": "match total",
+          "card": "yellow"
+        }
+      ],
+      "sources": [
+        {
+          "id": "liga-gilvicente-sporting-j14",
+          "independence_group": "Liga Portugal official",
+          "url": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/14/4",
+          "claims": {
+            "tracked_player_yellows": 3,
+            "tracked_player_dismissals": 0,
+            "opponent_player_yellows": 1,
+            "opponent_player_dismissals": 0,
+            "tracked_fouls": 12,
+            "opponent_fouls": 17
+          },
+          "note": "Official match centre: 17 fouls Gil Vicente, 12 Sporting; 1 yellow Gil Vicente, 3 Sporting; no reds."
+        },
+        {
+          "id": "pitchlab-gilvicente-sporting-j14",
+          "independence_group": "PitchLabStats",
+          "url": "https://pitchlabstats.com/match/2026-12-12-gil-vicente-sporting-cp",
+          "claims": {
+            "tracked_player_yellows": 3,
+            "tracked_player_dismissals": 0,
+            "opponent_player_yellows": 1,
+            "opponent_player_dismissals": 0,
+            "tracked_fouls": 13,
+            "opponent_fouls": 16
+          },
+          "note": "Match event timeline lists all four player yellows; discipline stats 16 Gil Vicente fouls and 13 Sporting fouls."
+        },
+        {
+          "id": "golmates-gilvicente-sporting-j14",
+          "independence_group": "GolMates",
+          "url": "https://www.golmates.com/pt/uefa/portugal/primeira-liga/2026-2027/resultados/gil-vicente-vs-sporting-cp-2026-12-12",
+          "claims": {
+            "tracked_player_yellows": 3,
+            "tracked_player_dismissals": 0,
+            "opponent_player_yellows": 1,
+            "opponent_player_dismissals": 0,
+            "tracked_fouls": 13,
+            "opponent_fouls": 16
+          },
+          "note": "Independent event timeline and match stats: player yellows 3-1, no reds, fouls 16-13."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "team_fouls",
+          "status": "unresolved",
+          "observed_values": [
+            "Liga Portugal: Gil Vicente 17 / Sporting 12",
+            "PitchLabStats and GolMates: Gil Vicente 16 / Sporting 13"
+          ],
+          "chosen_value": null,
+          "resolution_note": "Official league centre differs by one foul per team from two independent statistical feeds. Keep the match pending and exclude it from publishable cumulative totals until the source definition/data is reconciled."
+        }
+      ],
+      "notes": "Four player yellow events for Sporting independently listed at 38', 45', 65' and 90+2'; Gil Vicente has one player yellow. No player dismissals. Foul totals conflict by one per side; no staff-card event identified in reviewed event feeds. Card data is strongly corroborated, but whole match remains pending due foul-stat conflict."
+    }
+  ]
 }
