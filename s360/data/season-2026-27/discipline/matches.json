@@ -112,6 +112,42 @@
         }
       ],
       "notes": "Four player yellow events for Sporting independently listed at 38', 45', 65' and 90+2'; Gil Vicente has one player yellow. No player dismissals. Foul totals conflict by one per side; no staff-card event identified in reviewed event feeds. Card data is strongly corroborated, but whole match remains pending due foul-stat conflict."
+    },
+    {
+      "match_id": "2026-12-13-fc-porto-estrela",
+      "comparison_game_number": 14,
+      "played_at": "2026-12-13",
+      "competition_round": 14,
+      "tracked_club": "FC Porto",
+      "opponent": "Estrela Amadora",
+      "status": "completed",
+      "verification_status": "pending_evidence",
+      "result": "FC Porto 2-1 Estrela Amadora",
+      "referee": "João Gonçalves",
+      "var": "Rui Soares",
+      "resolved": {
+        "tracked_fouls": null,
+        "opponent_fouls": null
+      },
+      "cards": [],
+      "sources": [
+        {
+          "id": "liga-porto-estrela-j14",
+          "independence_group": "Liga Portugal official",
+          "url": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/14/7",
+          "claims": {},
+          "note": "Official match centre reports final score 2-1 and appoints João Gonçalves; match-level discipline event totals not exposed in captured content."
+        },
+        {
+          "id": "abola-porto-estrela-j14",
+          "independence_group": "A BOLA",
+          "url": "https://www.abola.pt/futebol/jogo/fc-porto-estrela-da-amadora-11216377/liveblog",
+          "claims": {},
+          "note": "Live match centre located; final disciplinary event data not extracted at this check."
+        }
+      ],
+      "conflicts": [],
+      "notes": "Played match; score and referee verified. No reliable full-time match-level foul/card totals or event chronology yet captured. Keep pending; do not infer zero cards or fouls."
     }
   ]
 }
