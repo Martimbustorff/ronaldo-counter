@@ -435,6 +435,38 @@
         }
       ],
       "notes": "Partial incident review only. No zero-error inference. The 42' card decision is disputed. Need complete coverage of all relevant incidents and named-source families before match can be marked fully reviewed; candidate/disputed decisions remain excluded from public totals."
+    },
+    {
+      "match_id": "2026-12-13-fc-porto-estrela",
+      "played_at": "2026-12-13",
+      "comparison_game_number": 14,
+      "competition_round": 14,
+      "tracked_club": "FC Porto",
+      "opponent": "Estrela Amadora",
+      "status": "completed",
+      "review_status": "pending_evidence_review",
+      "referee": "João Gonçalves",
+      "var": "Rui Soares",
+      "result": "FC Porto 2-1 Estrela Amadora",
+      "evidence_found": [
+        {
+          "source_family": "Liga Portugal official",
+          "url": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/14/7",
+          "finding": "Official match centre confirms final 2-1 and referee João Gonçalves; no incident-level referee adjudication extracted."
+        },
+        {
+          "source_family": "A BOLA",
+          "url": "https://www.abola.pt/futebol/jogo/fc-porto-estrela-da-amadora-11216377/liveblog",
+          "finding": "Live match centre located; retrospective named analyst review not yet found."
+        },
+        {
+          "source_family": "Renascença VAR Bola Branca",
+          "url": "https://portuguesportugal.pt/videos/EHLq80uWxhc/fc-porto-estrela-da-amadora-veja-o-relato-em-direto/",
+          "finding": "Live coverage included VAR Bola Branca Tiago Rocha; no post-match incident verdict captured."
+        }
+      ],
+      "decisions": [],
+      "notes": "No complete incident-level post-match evidence yet. Searches for Pedro Henriques/A BOLA, Marco Ferreira/Jorge Faustino/Iturralde/Record, Coroado/Leirós/Fortunato/O JOGO, Renascença, Verdade Desportiva and VSPORTS did not surface a retrospective decision analysis at this run. Keep pending; no zero-error inference."
     }
   ],
   "already_complete_elsewhere": [
