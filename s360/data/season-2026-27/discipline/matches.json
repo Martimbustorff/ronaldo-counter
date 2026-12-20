@@ -2954,13 +2954,6 @@
           "subject": "Georgios Vagiannidis",
           "minute": "90+2",
           "card": "yellow"
-        },
-        {
-          "side": "opponent",
-          "subject_type": "player",
-          "subject": "Gil Vicente player(s)",
-          "minute": "match total",
-          "card": "yellow"
         }
       ],
       "sources": [
@@ -3005,6 +2998,27 @@
             "opponent_fouls": 16
           },
           "note": "Independent event timeline and match stats: player yellows 3-1, no reds, fouls 16-13."
+        },
+        {
+          "id": "footballwebpages-gilvicente-sporting-j14",
+          "independence_group": "Football Web Pages",
+          "url": "https://www.footballwebpages.co.uk/match/2026-2027/portuguese-primeira-liga/gil-vicente/sporting-cp/596557",
+          "claims": {
+            "tracked_fouls": 13,
+            "opponent_fouls": 16,
+            "tracked_player_yellows": 3,
+            "tracked_player_dismissals": 0,
+            "opponent_player_yellows": 1,
+            "opponent_player_dismissals": 0
+          },
+          "note": "Full-time stats: Gil Vicente 16 fouls, Sporting 13; yellows 1-3."
+        },
+        {
+          "id": "renascenca-leiros-sporting-j14",
+          "independence_group": "Renascença VAR Bola Branca",
+          "url": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/12/nota-4-para-miguel-nogueira-decidiu-bem-lances-nas-areas/497311/",
+          "claims": {},
+          "note": "José Leirós rates refereeing positively and says yellow cards were correctly shown; not a foul-stat feed."
         }
       ],
       "conflicts": [
@@ -3013,13 +3027,23 @@
           "status": "unresolved",
           "observed_values": [
             "Liga Portugal: Gil Vicente 17 / Sporting 12",
-            "PitchLabStats and GolMates: Gil Vicente 16 / Sporting 13"
+            "Football Web Pages, PitchLabStats and GolMates: Gil Vicente 16 / Sporting 13"
           ],
           "chosen_value": null,
-          "resolution_note": "Official league centre differs by one foul per team from two independent statistical feeds. Keep the match pending and exclude it from publishable cumulative totals until the source definition/data is reconciled."
+          "resolution_note": "Official league centre differs by one foul per team from multiple match-stat feeds. Do not select by majority without establishing counting definitions."
+        },
+        {
+          "field": "tracked_player_yellows",
+          "status": "unresolved",
+          "observed_values": [
+            "Liga Portugal: Sporting 3",
+            "staged event list: four named Sporting cautions"
+          ],
+          "chosen_value": null,
+          "resolution_note": "Official team total conflicts with four player-level events in the staged chronology. Verify event attribution before publication."
         }
       ],
-      "notes": "Four player yellow events for Sporting independently listed at 38', 45', 65' and 90+2'; Gil Vicente has one player yellow. No player dismissals. Foul totals conflict by one per side; no staff-card event identified in reviewed event feeds. Card data is strongly corroborated, but whole match remains pending due foul-stat conflict."
+      "notes": "Match result and referee review verified. Discipline totals remain blocked: official foul totals 17-12 vs multiple feeds 16-13; official player yellow total 1-3 vs four named Sporting cautions in staged chronology. No red cards reported. Staff cards not inferred."
     },
     {
       "match_id": "2026-12-13-fc-porto-estrela",
@@ -3056,6 +3080,104 @@
       ],
       "conflicts": [],
       "notes": "Played match; score and referee verified. No reliable full-time match-level foul/card totals or event chronology yet captured. Keep pending; do not infer zero cards or fouls."
+    },
+    {
+      "match_id": "2026-12-14-benfica-braga",
+      "comparison_game_number": 14,
+      "played_at": "2026-12-14",
+      "competition_round": 14,
+      "tracked_club": "SL Benfica",
+      "opponent": "SC Braga",
+      "status": "completed",
+      "verification_status": "pending_evidence",
+      "result": "SL Benfica 3-2 SC Braga",
+      "referee": "David Rafael Silva",
+      "var": "Tiago Martins",
+      "resolved": {
+        "tracked_fouls": null,
+        "opponent_fouls": null
+      },
+      "cards": [
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "Gianluca Prestianni",
+          "minute": "19",
+          "card": "yellow"
+        },
+        {
+          "side": "tracked",
+          "subject_type": "player",
+          "subject": "Samuel Dahl",
+          "minute": "37",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Gabriel Silva",
+          "minute": "56",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Víctor Gómez",
+          "minute": "61",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Pau Víctor",
+          "minute": "68",
+          "card": "yellow"
+        },
+        {
+          "side": "opponent",
+          "subject_type": "player",
+          "subject": "Bernardo Fontes",
+          "minute": "90+4",
+          "card": "yellow"
+        }
+      ],
+      "sources": [
+        {
+          "id": "liga-benfica-braga-j14",
+          "independence_group": "Liga Portugal official",
+          "url": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/14/8?tab=match_previous_analysis",
+          "claims": {
+            "tracked_fouls": 9,
+            "opponent_fouls": 12,
+            "tracked_player_yellows": 2,
+            "tracked_player_dismissals": 0,
+            "opponent_player_yellows": 4,
+            "opponent_player_dismissals": 0
+          },
+          "note": "Official match centre: 9-12 fouls; 2-4 player yellows; no reds."
+        },
+        {
+          "id": "benfica-matchcenter-braga-j14",
+          "independence_group": "SL Benfica match centre",
+          "url": "https://www.slbenfica.pt/pt-pt/futebol/match-center/benfica-braga-14-dezembro-2026",
+          "claims": {
+            "tracked_player_yellows": 2,
+            "tracked_player_dismissals": 0,
+            "opponent_player_yellows": 4,
+            "opponent_player_dismissals": 0
+          },
+          "note": "Club match centre lists all six player bookings with names/minutes; does not provide team foul totals."
+        },
+        {
+          "id": "abola-pedrohenriques-benfica-braga-j14",
+          "independence_group": "Pedro Henriques / A BOLA",
+          "url": "https://www.abola.pt/noticias/cinco-golos-e-todos-legais-a-analise-do-benfica-sc-braga-2026121500031458297",
+          "claims": {},
+          "note": "Named referee review identifies card decisions; independent match event corroboration."
+        }
+      ],
+      "conflicts": [],
+      "notes": "Full-time discipline is explicit in the official Liga match centre and the Benfica match centre; A BOLA provides independent named event-level corroboration. Staff events not yet identified; no staff card inferred."
     }
   ]
 }
