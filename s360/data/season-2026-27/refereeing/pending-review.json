@@ -434,7 +434,8 @@
           "public_count": false
         }
       ],
-      "notes": "Partial incident review only. No zero-error inference. The 42' card decision is disputed. Need complete coverage of all relevant incidents and named-source families before match can be marked fully reviewed; candidate/disputed decisions remain excluded from public totals."
+      "notes": "J14 review started. Renascença VAR Bola Branca/José Leirós (12 Dec) gives Miguel Nogueira note 4, calls it a good refereeing performance, says penalty/non-penalty area decisions and yellow cards were correct. No second independent named editorial family with incident-level coverage located in this run. Keep pending; do not infer zero errors.",
+      "last_checked_at": "2026-12-20"
     },
     {
       "match_id": "2026-12-13-fc-porto-estrela",
@@ -466,7 +467,8 @@
         }
       ],
       "decisions": [],
-      "notes": "No complete incident-level post-match evidence yet. Searches for Pedro Henriques/A BOLA, Marco Ferreira/Jorge Faustino/Iturralde/Record, Coroado/Leirós/Fortunato/O JOGO, Renascença, Verdade Desportiva and VSPORTS did not surface a retrospective decision analysis at this run. Keep pending; no zero-error inference."
+      "notes": "J14 review started. Sources: Renascença VAR Bola Branca/Tiago Rocha note 4 (13 Dec); Record/Iturralde article (15 Dec); Verdade Desportiva incident-level records. 55' missed yellow for Jordán: 2/2 Marco Ferreira and Jorge Faustino, both Record; candidate pending a second independent editorial family. 80' Samu-Lekovic penalty appeal: no error confirmed by Pedro Henriques/A BOLA, Jorge Faustino/Record and Jorge Coroado, José Leirós, Fortunato Azevedo/O JOGO. 1' arm contact and 3' missed yellow remain candidate; 20' Schappo caution disputed. Not complete.",
+      "last_checked_at": "2026-12-20"
     },
     {
       "match_id": "2026-12-14-benfica-braga",
@@ -489,7 +491,7 @@
         "Verdade Desportiva"
       ],
       "last_checked_at": "2026-12-20",
-      "notes": "Pedro Henriques/A BOLA (15 Dec) reviews penalty appeals, offside/VAR at 27', Pau Víctor goal 51', yellow decisions, missed Víctor Gómez yellow 45+1, corner decisions and Palhinha goal 90+5. Independent synthesis attributes agreement on key decisions to Marco Ferreira and Jorge Faustino; retain missed yellow as candidate pending source-family confirmation."
+      "notes": "J14 review started. Pedro Henriques/A BOLA (15 Dec) confirms Pavlidis 16' no penalty, Pavlidis 27' offside/VAR correct, Pau Víctor 51' legal, Travassos 86' no penalty, Palhinha 90+5' legal; identifies missed Víctor Gómez yellow at 45+1 and two corner-to-goal-kick errors. Secondary synthesis reports Marco Ferreira and Jorge Faustino agree on key penalty/offside decisions. Missed yellow/corner errors remain candidates until exact incident and independent family provenance logged."
     }
   ],
   "already_complete_elsewhere": [
