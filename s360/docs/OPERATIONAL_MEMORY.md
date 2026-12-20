@@ -294,3 +294,11 @@ Verify and ingest Benfica–Alverca after 2 Nov match; rebuild snapshot 010 only
 - Rebuilt comparison snapshots 012 and 013 from immutable five-match baseline plus verified match-level data. Both snapshots are publishable. Snapshot 013 is as of 2026-12-06 and includes 13 league matches per tracked club.
 - Public cumulative metrics at game 13: Porto 185 fouls / 19 player yellows / 0 player dismissals vs opponents 148 / 23 / 3; Benfica 151 / 25 / 2 vs 204 / 40 / 2; Sporting 152 / 25 / 2 vs 166 / 33 / 1. A direct red to Eduardo Quaresma is counted as a player dismissal, not a yellow. Staff cards excluded.
 - Refereeing branch unchanged; its public snapshot remains blocked until all match reviews meet the separate evidence threshold.
+
+
+## 2026-12-20 — J14 review checkpoint
+
+- J14 is complete for Porto, Benfica and Sporting. J15 remains in progress; FC Famalicão–FC Porto and Rio Ave–SL Benfica are scheduled 21 Dec, Sporting–Estoril Praia on 22 Dec.
+- J14 discipline data staged as pending for all three clubs. Sporting has unresolved official-vs-independent foul and yellow-event discrepancies; Porto has a one-foul discrepancy; Benfica has official/club match-centre corroboration but requires another independent statistical source. J13 remains the last publishable cumulative discipline snapshot.
+- J14 refereeing reviews are queued for all three tracked matches. Renascença VAR Bola Branca/José Leirós reviewed Gil Vicente–Sporting positively. Pedro Henriques/A BOLA reviewed Benfica–Braga and identified a missed Víctor Gómez yellow and two corner decisions among otherwise correct key decisions; further independent named-source threshold is required. Porto–Estrela remains pending named expert review. Refereeing snapshot remains blocked; no missing analysis is treated as zero errors.
+- No J14 infographic generated because the discipline data is not publishable.
