@@ -467,6 +467,29 @@
       ],
       "decisions": [],
       "notes": "No complete incident-level post-match evidence yet. Searches for Pedro Henriques/A BOLA, Marco Ferreira/Jorge Faustino/Iturralde/Record, Coroado/Leirós/Fortunato/O JOGO, Renascença, Verdade Desportiva and VSPORTS did not surface a retrospective decision analysis at this run. Keep pending; no zero-error inference."
+    },
+    {
+      "match_id": "2026-12-14-benfica-braga",
+      "played_at": "2026-12-14",
+      "competition_round": 14,
+      "tracked_club": "SL Benfica",
+      "opponent": "SC Braga",
+      "review_status": "pending_evidence_review",
+      "searched_source_families": [
+        "Liga Portugal / official material",
+        "VSPORTS",
+        "Pedro Henriques / A BOLA",
+        "Marco Ferreira / Record",
+        "Jorge Faustino / Record",
+        "Iturralde / Record",
+        "Jorge Coroado / O JOGO",
+        "José Leirós / O JOGO",
+        "Fortunato Azevedo / O JOGO",
+        "Renascença VAR Bola Branca",
+        "Verdade Desportiva"
+      ],
+      "last_checked_at": "2026-12-20",
+      "notes": "Pedro Henriques/A BOLA (15 Dec) reviews penalty appeals, offside/VAR at 27', Pau Víctor goal 51', yellow decisions, missed Víctor Gómez yellow 45+1, corner decisions and Palhinha goal 90+5. Independent synthesis attributes agreement on key decisions to Marco Ferreira and Jorge Faustino; retain missed yellow as candidate pending source-family confirmation."
     }
   ],
   "already_complete_elsewhere": [
