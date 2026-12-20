@@ -1813,6 +1813,162 @@
         }
       ],
       "notes": "One source family; no inferred corroboration."
+    },
+    {
+      "decision_id": "2026-12-13-fc-porto-estrela-55m-missed-yellow-jordan",
+      "match_id": "2026-12-13-fc-porto-estrela",
+      "tracked_club": "FC Porto",
+      "minute": "55",
+      "incident": "Joan Jordán agarró Froholdt fora da disputa da bola; livre assinalado sem amarelo.",
+      "direction": "against",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Marco Ferreira / Record",
+          "reviewer": "Marco Ferreira",
+          "url": "https://verdadedesportiva.pt/lances/8c5e08e5-c0f9-41b8-ad35-81f04fff38b5",
+          "verdict": "error"
+        },
+        {
+          "source_family": "Jorge Faustino / Record",
+          "reviewer": "Jorge Faustino",
+          "url": "https://verdadedesportiva.pt/lances/8c5e08e5-c0f9-41b8-ad35-81f04fff38b5",
+          "verdict": "error"
+        }
+      ],
+      "notes": "Verdade Desportiva reports 2/2 consensus for a missed yellow. Both cited reviewers belong to Record; keep candidate until an independent editorial family confirms."
+    },
+    {
+      "decision_id": "2026-12-13-fc-porto-estrela-80m-no-penalty-lekovic-samu",
+      "match_id": "2026-12-13-fc-porto-estrela",
+      "tracked_club": "FC Porto",
+      "minute": "80",
+      "incident": "Contact between Stefan Lekovic and Samu in Estrela penalty area; no penalty awarded.",
+      "direction": "against",
+      "status": "confirmed_no_error",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://verdadedesportiva.pt/lances/fbefa1d9-bd96-49ea-8591-b8aa2ef726f6",
+          "verdict": "no_error"
+        },
+        {
+          "source_family": "Jorge Faustino / Record",
+          "reviewer": "Jorge Faustino",
+          "url": "https://verdadedesportiva.pt/lances/fbefa1d9-bd96-49ea-8591-b8aa2ef726f6",
+          "verdict": "no_error"
+        },
+        {
+          "source_family": "Jorge Coroado / O JOGO",
+          "reviewer": "Jorge Coroado",
+          "url": "https://verdadedesportiva.pt/lances/fbefa1d9-bd96-49ea-8591-b8aa2ef726f6",
+          "verdict": "no_error"
+        },
+        {
+          "source_family": "José Leirós / O JOGO",
+          "reviewer": "José Leirós",
+          "url": "https://verdadedesportiva.pt/lances/fbefa1d9-bd96-49ea-8591-b8aa2ef726f6",
+          "verdict": "no_error"
+        },
+        {
+          "source_family": "Fortunato Azevedo / O JOGO",
+          "reviewer": "Fortunato Azevedo",
+          "url": "https://verdadedesportiva.pt/lances/fbefa1d9-bd96-49ea-8591-b8aa2ef726f6",
+          "verdict": "no_error"
+        }
+      ],
+      "notes": "Independent named A BOLA, Record and O JOGO analyses agree no penalty: first offence is Samu's handball. Excluded from error totals."
+    },
+    {
+      "decision_id": "2026-12-13-fc-porto-estrela-1m-arm-froholdt-jordan",
+      "match_id": "2026-12-13-fc-porto-estrela",
+      "tracked_club": "FC Porto",
+      "minute": "1",
+      "incident": "Froholdt contact with arm to Joan Jordán's face.",
+      "direction": "for",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Verdade Desportiva",
+          "reviewer": "Verdade Desportiva consensus page",
+          "url": "https://verdadedesportiva.pt/clubes/fc-porto?sep=jornadas",
+          "verdict": "error"
+        }
+      ],
+      "notes": "Verdade Desportiva shows consensus error; second independent named editorial review not yet logged."
+    },
+    {
+      "decision_id": "2026-12-13-fc-porto-estrela-3m-missed-yellow",
+      "match_id": "2026-12-13-fc-porto-estrela",
+      "tracked_club": "FC Porto",
+      "minute": "3",
+      "incident": "Missed yellow card in FC Porto-Estrela Amadora.",
+      "direction": "against",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Verdade Desportiva",
+          "reviewer": "Verdade Desportiva consensus page",
+          "url": "https://verdadedesportiva.pt/clubes/fc-porto?sep=jornadas",
+          "verdict": "error"
+        }
+      ],
+      "notes": "Verdade Desportiva consensus entry; incident details and second independent named review still required."
+    },
+    {
+      "decision_id": "2026-12-13-fc-porto-estrela-20m-schappo-yellow",
+      "match_id": "2026-12-13-fc-porto-estrela",
+      "tracked_club": "FC Porto",
+      "minute": "20",
+      "incident": "Yellow card shown to Bernardo Schappo for contact with Pepê.",
+      "direction": "for",
+      "status": "disputed",
+      "provenance": [
+        {
+          "source_family": "Verdade Desportiva",
+          "reviewer": "Verdade Desportiva consensus page",
+          "url": "https://verdadedesportiva.pt/clubes/fc-porto?sep=jornadas",
+          "verdict": "disputed"
+        }
+      ],
+      "notes": "Verdade Desportiva labels opinions divided. Do not include in public totals."
+    },
+    {
+      "decision_id": "2026-12-14-benfica-braga-45plus1-missed-yellow-victor-gomez",
+      "match_id": "2026-12-14-benfica-braga",
+      "tracked_club": "SL Benfica",
+      "minute": "45+1",
+      "incident": "Víctor Gómez puxou a camisola de Prestianni fora da zona da bola; amarelo por mostrar.",
+      "direction": "for",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/cinco-golos-e-todos-legais-a-analise-do-benfica-sc-braga-2026121500031458297",
+          "verdict": "error"
+        }
+      ],
+      "notes": "Single named family supports missed yellow. Await independent named editorial corroboration."
+    },
+    {
+      "decision_id": "2026-12-14-benfica-braga-corner-decisions",
+      "match_id": "2026-12-14-benfica-braga",
+      "tracked_club": "SL Benfica",
+      "minute": "various",
+      "incident": "Two corner kicks incorrectly converted into goal kicks.",
+      "direction": "for",
+      "status": "candidate",
+      "provenance": [
+        {
+          "source_family": "Pedro Henriques / A BOLA",
+          "reviewer": "Pedro Henriques",
+          "url": "https://www.abola.pt/noticias/cinco-golos-e-todos-legais-a-analise-do-benfica-sc-braga-2026121500031458297",
+          "verdict": "error"
+        }
+      ],
+      "notes": "A BOLA identifies two errors; exact minute attribution and second independent named review not yet established."
     }
   ]
 }
