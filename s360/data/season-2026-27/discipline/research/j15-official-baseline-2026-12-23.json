@@ -1,0 +1,48 @@
+{
+  "season": "2026-27",
+  "scope": "discipline_reconstruction_research",
+  "as_of": "2026-12-23",
+  "status": "provisional_not_publishable",
+  "comparison_round": 15,
+  "round_completion": {
+    "FC Porto": {"played": 15, "match": "FC Famalicao 3-4 FC Porto", "date": "2026-12-21"},
+    "SL Benfica": {"played": 15, "match": "Rio Ave FC 2-5 SL Benfica", "date": "2026-12-21"},
+    "Sporting CP": {"played": 15, "match": "Sporting CP 3-1 Estoril Praia", "date": "2026-12-22"}
+  },
+  "official_pre_round15_discipline_baseline": {
+    "note": "Liga Portugal media-kit match reports for Jornada 15 provide season discipline totals before the J15 fixture; player match stats show previous completed match. These are official/league-published editorial statistics, not a substitute for S360 match-level two-independent-source verification.",
+    "FC Porto": {"games": 14, "player_yellows": 23, "player_dismissals": 0, "second_yellows": 0, "direct_reds": 0, "source": "https://www.ligaportugal.pt/backoffice/assets/FC_Famalicao_FC_Porto_Jornada_15_1ff62968d3.pdf#page=12"},
+    "SL Benfica": {"games": 14, "player_yellows": 27, "player_dismissals": 2, "second_yellows": 1, "direct_reds": 1, "source": "https://www.ligaportugal.pt/backoffice/assets/Rio_Ave_FC_SL_Benfica_Jornada_15_a3d7f08032.pdf#page=6"},
+    "Sporting CP": {"games": 14, "player_yellows": 27, "player_dismissals": 2, "second_yellows": 0, "direct_reds": 2, "source": "https://www.ligaportugal.pt/backoffice/assets/Sporting_CP_Estoril_Praia_Jornada_15_29325b6dd9.pdf#page=6"}
+  },
+  "j15_player_card_events": {
+    "Sporting CP": [
+      {"player": "Maxi Araújo", "card": "yellow", "minute": "not transcribed in current source extract"},
+      {"player": "João Simões", "card": "yellow", "minute": "not transcribed in current source extract"},
+      {"player": "Georgios Vagiannidis", "card": "yellow", "minute": "not transcribed in current source extract"}
+    ],
+    "note": "Liga Portugal/zerozero match-media-kit starting XI and substitute tables show three Sporting player yellows in the J15 fixture. Event minutes and independent match-level corroboration remain to be added."
+  },
+  "known_source_limitations": [
+    "Current repository discipline match ledger contains verified records only through comparison game 7; it does not contain complete J8-J15 match-level records.",
+    "The official J15 reports expose 14-match pre-fixture season card totals and the previous match player stats, not the full S360 match-level foul/card evidence for all three J15 fixtures.",
+    "No cumulative fouls total is accepted from a single provider. J8-J15 per-match fouls still require independent source reconciliation.",
+    "Staff cards must remain separate from player totals. A second-yellow dismissal must contribute one yellow and one dismissal."
+  ],
+  "publishability": {
+    "discipline_snapshot": false,
+    "infographic": false,
+    "blocking_reasons": [
+      "J8-J15 match-level ledger incomplete",
+      "J15 match events not fully reconciled against two independent source groups",
+      "cumulative foul totals not independently reconstructed",
+      "source conflicts not yet resolved for all matches"
+    ]
+  },
+  "sources": [
+    {"publisher": "Liga Portugal / zerozero media kit", "url": "https://www.ligaportugal.pt/backoffice/assets/FC_Famalicao_FC_Porto_Jornada_15_1ff62968d3.pdf#page=12", "supports": "FC Porto pre-J15 cumulative player discipline and match-event tables"},
+    {"publisher": "Liga Portugal / zerozero media kit", "url": "https://www.ligaportugal.pt/backoffice/assets/Rio_Ave_FC_SL_Benfica_Jornada_15_a3d7f08032.pdf#page=6", "supports": "SL Benfica pre-J15 cumulative player discipline and match-event tables"},
+    {"publisher": "Liga Portugal / zerozero media kit", "url": "https://www.ligaportugal.pt/backoffice/assets/Sporting_CP_Estoril_Praia_Jornada_15_29325b6dd9.pdf#page=6", "supports": "Sporting CP pre-J15 cumulative player discipline and match-event tables"},
+    {"publisher": "Liga Portugal", "url": "https://www.ligaportugal.pt/competicao/854/liga-portugal-betclic/20262027/calendario", "supports": "J15 results and completion"}
+  ]
+}
